@@ -1,0 +1,6104 @@
+{
+ "format": 1,
+ "exe": {
+  "sha256": "f9dd86c054878ce6276beb07c1fd61874f7a1e4bf1f241b084c65b73e24168a7",
+  "size": 4800512
+ },
+ "bun": {
+  "sha256": "07e1c37a2e5ba4b3e6a17b257e653409c31d5f0b3f9df3464aec36adbbced9d0",
+  "size": 8008064
+ },
+ "checks": [
+  {
+   "name": "NFSU2_FN_BARRIER_TEST",
+   "kind": "code",
+   "va": "0x005D2E60",
+   "len": 32,
+   "sha256": "5bcb3962687a9ddfd35c328e5a93087f1193705179c09cc9bc62415a0901f5d3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEGMENT_TEST",
+   "kind": "code",
+   "va": "0x005D4D50",
+   "len": 32,
+   "sha256": "28643aadac693a862168951445b5739c0eb18d8b4afa553f027485267d3a7a63",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BARRIER_CLEAR",
+   "kind": "code",
+   "va": "0x005D4FE0",
+   "len": 32,
+   "sha256": "b37300bce4c1223b795b0263f29fad66e9b74a3455ddab8a4ec00391a1ae2d9d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BARRIER_APPLY",
+   "kind": "code",
+   "va": "0x005D5010",
+   "len": 32,
+   "sha256": "90734f029a298b3bc2f03a700c2e137e258e04477169500c03e18e15c7bce198",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DESC_ACCESSOR",
+   "kind": "code",
+   "va": "0x005D6430",
+   "len": 14,
+   "sha256": "61d88e5e0e87a8cafe63e5d04237d59b8ade5033e27c94614456aeced0846f29",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VISUAL_APPLY",
+   "kind": "code",
+   "va": "0x005710A0",
+   "len": 32,
+   "sha256": "7c6eae3e35ead6d45c529e784bd6682eab62c66228852287807c88cfa1e0a39a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VISUAL_REMOVE",
+   "kind": "code",
+   "va": "0x005710E0",
+   "len": 32,
+   "sha256": "93c79bb935c6f10503d4efd9dd8c52f640c962217f89abce0647bb9c5c1a8129",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DESC_NOTIFY",
+   "kind": "code",
+   "va": "0x005DB0E0",
+   "len": 32,
+   "sha256": "e4b979bb88a2b073d3b8475b99e9528e5a813c50e84d7375b02b965ed1eb69b0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COLL_PARSE",
+   "kind": "code",
+   "va": "0x005D8140",
+   "len": 32,
+   "sha256": "a667a9efcd1f641f0a5a3155a22f1020b5e4bf0d6ecaf23490f52c221021ae09",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COLL_UNPARSE",
+   "kind": "code",
+   "va": "0x005D8250",
+   "len": 32,
+   "sha256": "fd4a61b99745ae80967c086cf00903b9c57ec0cfac7dd2bf295c9ed9fca2a3dd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BROADPHASE",
+   "kind": "code",
+   "va": "0x005E0D30",
+   "len": 32,
+   "sha256": "ed81583289f03d995f38538021edad9a45196bd6840d453ccbaa9db06ab2ead6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GATHER",
+   "kind": "code",
+   "va": "0x005E5890",
+   "len": 32,
+   "sha256": "afe12a037221f9b9274dd849e3b1fcb357b5fe1b4987b5f9c98372b45c5d310b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REGISTER",
+   "kind": "code",
+   "va": "0x005D80F0",
+   "len": 32,
+   "sha256": "bf2d02aa69d499328bed4adc44037d94544afbf6187fd7ccc241a2a321c2fadb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INSTANCE_BUILD",
+   "kind": "code",
+   "va": "0x005D7F10",
+   "len": 32,
+   "sha256": "c4adb26efbce7d752543a821d344ce96bb55bf6d22d9fe6985e4dd71d7654f54",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CORNERS",
+   "kind": "code",
+   "va": "0x005D2CC0",
+   "len": 32,
+   "sha256": "0a8695907769d72d14584828f23340cdee973bc800c0ef214fc3b561f69af068",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NARROWPHASE",
+   "kind": "code",
+   "va": "0x005D3920",
+   "len": 32,
+   "sha256": "66a0f1b2020d99fd01c3b8b8dbed7ced160a5f43035b6fce1f08f20eee0758d6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ARM_INIT",
+   "kind": "code",
+   "va": "0x005D8350",
+   "len": 32,
+   "sha256": "ef86b223f56aed9764c6c3c564fad95d476358e9d8f8038ac7d6bc65b381d732",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GROUP_LOOKUP",
+   "kind": "code",
+   "va": "0x005DB340",
+   "len": 32,
+   "sha256": "911693f31f8ab16d0dacfa14d4270b5e9ea6e7480a7469ede69898bb0aa469c9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GROUP_APPLY",
+   "kind": "code",
+   "va": "0x00571160",
+   "len": 32,
+   "sha256": "478e9a18718999f082e8e6f03c8a0ea081925132d5bebed2e710cfdcd87dd9c9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GRAPH_BUILD",
+   "kind": "code",
+   "va": "0x005E9E80",
+   "len": 32,
+   "sha256": "fe3fe66042a778b85c22a4f0a04a753eac2018fadaf64948afdb25c67d0b88e2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GRAPH_RESET",
+   "kind": "code",
+   "va": "0x005D98C0",
+   "len": 32,
+   "sha256": "07f9e082e4affd6e69c135efdd9b5a1dd88aa69bc71d2b2c20afa02ab6d2181d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LINK_SORT",
+   "kind": "code",
+   "va": "0x005E2BD0",
+   "len": 32,
+   "sha256": "0756342867581bb8fa7d438dc8b4309b5dcf8bae90768f9870f4e49ac01fa553",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GRAPH_ROAD_WALK",
+   "kind": "code",
+   "va": "0x005E1CA0",
+   "len": 32,
+   "sha256": "3e28dfd369e46cdff9722c5c9956f9fe401f458e3e85f95ceb1aedfb10d29b62",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GRAPH_CARRY_BACK",
+   "kind": "code",
+   "va": "0x005E15F0",
+   "len": 32,
+   "sha256": "d23a0cdb6acaa7bd19c5f4bcbfbb6c61e663ed1b34fcddc68fbcfea7cc2be8d6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_GRAPH_LOOKAHEAD",
+   "kind": "data",
+   "va": "0x007A464C",
+   "len": 16,
+   "sha256": "30aab1df588d39f6225d19cc213af4fc381bce4aefcb9deb17360158cd595484"
+  },
+  {
+   "name": "NFSU2_FN_GROUND_PROBE",
+   "kind": "code",
+   "va": "0x005E72E0",
+   "len": 32,
+   "sha256": "521dcdd1e5657aeaefb87b2c5234e810d67b3ad935839c89ad3d0c3bca281dc8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_SIT_ON_GROUND",
+   "kind": "code",
+   "va": "0x005F49F0",
+   "len": 32,
+   "sha256": "a5781b93dc0509791a8b5a15d1cea9741c31eb04fd4122e0e3237ff67739dbf9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_SEAT",
+   "kind": "code",
+   "va": "0x005F5010",
+   "len": 32,
+   "sha256": "df4a538ba821baeb1995921fefebd12458da95790ff9e301c01fdba46592a096",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_PLACE_FULL",
+   "kind": "code",
+   "va": "0x005F52C0",
+   "len": 32,
+   "sha256": "90019c848611eea9139113b64fe9cb782d25a0065bb41a1ec67a71008455ed92",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_PLACE",
+   "kind": "code",
+   "va": "0x005FBD60",
+   "len": 32,
+   "sha256": "c4e2efab9b832072b69af4d61a9401999626a0676a07ce103cc52919710b58a9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_PLACE_ON_ROAD",
+   "kind": "code",
+   "va": "0x005FBED0",
+   "len": 32,
+   "sha256": "450ae4b246f3bca3101d3f08095b52cd540c833497b302d2c6082b080acbc77e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_RESEAT_ON_TILE",
+   "kind": "code",
+   "va": "0x005F6CD0",
+   "len": 32,
+   "sha256": "022c3a8cc6b22d75a820f30ed1b05118d673331339e34571b7fdb040f0c77a79",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_FORCED_RESET",
+   "kind": "code",
+   "va": "0x006009A0",
+   "len": 32,
+   "sha256": "abf219db0175cb0541a387023a90a4256acbbf85a61688b74de939353a39cbbc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ZONE_HANDLER",
+   "kind": "code",
+   "va": "0x005FBE00",
+   "len": 32,
+   "sha256": "64585babd2461e3c182a4f015c11114d4dd76311285acfdc51b36883e83c777c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_START_GRID_LOAD",
+   "kind": "code",
+   "va": "0x005EB5D0",
+   "len": 32,
+   "sha256": "d58453381ca0f16cbc56972d7ac650cc35c4967d0c423423ee271834c6e1a4b5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RACERS_PLACE",
+   "kind": "code",
+   "va": "0x006065B0",
+   "len": 32,
+   "sha256": "52f39ef96d9569e29d140709496374e22ab300d2f59ecb8dcc11b1f7d3c7ab89",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NIS_LINE_ANCHOR",
+   "kind": "code",
+   "va": "0x0042FC60",
+   "len": 32,
+   "sha256": "69eaf6dd4ff5ac281b2da7239d2a5ebed81288fba2fa3a82aee619a7e5a54f8a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NIS_KEY_ANCHOR",
+   "kind": "code",
+   "va": "0x00431930",
+   "len": 32,
+   "sha256": "2e8716ffa816becac9e3dcdded136a4b9f5093121219727bda8f0fb00f985357",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NIS_SCENE_ANCHOR",
+   "kind": "code",
+   "va": "0x00437270",
+   "len": 32,
+   "sha256": "527a23c3f0592822780b52e3b2e78597ac122b30aa2a5aa029d47142f67685b1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INTRO_NIS_ARM",
+   "kind": "code",
+   "va": "0x004305D0",
+   "len": 8,
+   "sha256": "ce7d052b12280e227703fab2a915a64a82a27ec027241e89bdae690a5dfefe8f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NIS_SELECT_SCENE",
+   "kind": "code",
+   "va": "0x00436840",
+   "len": 32,
+   "sha256": "2f3f6ca12998a4f1d7c7e5c3b6e9cce173a472e2136a55453b57cba2c8d76bf5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ICE_KEY_SPACE",
+   "kind": "code",
+   "va": "0x00448F50",
+   "len": 32,
+   "sha256": "9feac0ba294e3923158b792b866c81e6baf0bbf390aaf6407d7f707fac1eb279",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NIS_SCENE_START",
+   "kind": "code",
+   "va": "0x0043B000",
+   "len": 32,
+   "sha256": "6c4ed97a7ec9623633cc7c69bdef643b01fe437cf2891d82b992fb9eb34de503",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NIS_SCENE_MATRICES",
+   "kind": "code",
+   "va": "0x00431990",
+   "len": 32,
+   "sha256": "5a114176db19db771166f19f6b1b8ff002092fd8c7e07a639be7cc5cc82aae01",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ICE_LOAD_GROUPS",
+   "kind": "code",
+   "va": "0x0044A6C0",
+   "len": 32,
+   "sha256": "49955395fba09587cf4b849f7adddcdadce05ef711a2e80c59e5cf61e15a6a2c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ICE_REGISTER_GROUP",
+   "kind": "code",
+   "va": "0x0044A620",
+   "len": 32,
+   "sha256": "c66473df3f7082d2cbd6c64fa57a79556466942eb19cd2dc3d53d250a31ef53f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ICE_KEY_VECTOR",
+   "kind": "code",
+   "va": "0x00447A30",
+   "len": 32,
+   "sha256": "d231ea03467fe16ac75356ff4d362c933943396c4436c60160371a1c25e8adcd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADD_RANDOM_ENCOUNTER_CARS",
+   "kind": "code",
+   "va": "0x0053F000",
+   "len": 32,
+   "sha256": "0fa6eb096cf7974052f2b01148f37fe8489c425c1aa2e5875ceb1a39386851e6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RIVAL_ROAM_STATE",
+   "kind": "code",
+   "va": "0x0042EDF0",
+   "len": 32,
+   "sha256": "d83e0646c7036ef5033868ced53338da0623b22a9b5c13e52f1eb091bde408d0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RIVAL_PLACER",
+   "kind": "code",
+   "va": "0x0042A5E0",
+   "len": 32,
+   "sha256": "064d90a3f644213ce29985e4975dda9e9c16a289ed0ec39fb9efe65d663002e1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ROAD_POINT_AHEAD",
+   "kind": "code",
+   "va": "0x00415130",
+   "len": 32,
+   "sha256": "76700c1243ca79f66c6214d8543d344d566a149999a44f5596ef3d6c0a404090",
+   "start": true
+  },
+  {
+   "name": "NFSU2_RIVAL_PLACE_PERIOD",
+   "kind": "data",
+   "va": "0x00783D38",
+   "len": 16,
+   "sha256": "0688033a43a938b70d014dd4d9de6f33ef96790c93f675601c236c7224da43a4"
+  },
+  {
+   "name": "NFSU2_RIVAL_PLACE_DIST",
+   "kind": "data",
+   "va": "0x00783D08",
+   "len": 16,
+   "sha256": "1a63662030417f77617b8d690a52df96f86975f33ca2e21e972c33ee88958f9a"
+  },
+  {
+   "name": "NFSU2_FN_AI_PATH_EXTEND",
+   "kind": "code",
+   "va": "0x0041EC20",
+   "len": 32,
+   "sha256": "e0dee29791371e37b87ee8aff963f4bc27ee460a1a6f3626bef494ecb244f103",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_EMITTER_LOAD",
+   "kind": "code",
+   "va": "0x00491C70",
+   "len": 32,
+   "sha256": "3b4e2c86ee63f61ada2eebec5490f2f66848c4c9c89107adcfcf959f493c25bd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_EMITTER_UNLOAD",
+   "kind": "code",
+   "va": "0x00491D50",
+   "len": 32,
+   "sha256": "3b4e2c86ee63f61ada2eebec5490f2f66848c4c9c89107adcfcf959f493c25bd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_EMITTER_DEF_BY_HASH",
+   "kind": "code",
+   "va": "0x0048BC00",
+   "len": 32,
+   "sha256": "21bbe5e7ccd0ccd2d2e5d99d73461f894d3d02c6295ca912d4429064275f8b4c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_ANIM_MESSAGE",
+   "kind": "code",
+   "va": "0x00438CA0",
+   "len": 32,
+   "sha256": "da60a86cbcf296b491eb3140df3459fe4f14e384bbefc515fabe4f53bffa3231",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADD_TRAFFIC_CARS",
+   "kind": "code",
+   "va": "0x004FE9F0",
+   "len": 32,
+   "sha256": "c805ca8dfd0cee6a5e6a02f2be349a55e916da7656a564657ebd36e914817d5b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BARRIER_REBUILD",
+   "kind": "code",
+   "va": "0x00578060",
+   "len": 32,
+   "sha256": "6a0b3b7f29f658c9ec356c32ea2a2ff919b5899a4f04dcff28050f8280f11fc7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_REBUILD_TRACK",
+   "kind": "code",
+   "va": "0x0057A689",
+   "len": 32,
+   "sha256": "d8965d6336e01300968e95ad8687affaa198a95fdf207b1d085b5820c1ca037b"
+  },
+  {
+   "name": "NFSU2_SITE_REBUILD_CAREER",
+   "kind": "code",
+   "va": "0x005782C0",
+   "len": 32,
+   "sha256": "7107c5a948f628e3df845e5d0f7bd1ee0a86b4291b5613cbd38889abf5abe31d"
+  },
+  {
+   "name": "NFSU2_SITE_SOLID_READ_RACE",
+   "kind": "code",
+   "va": "0x0057A6E2",
+   "len": 32,
+   "sha256": "c5b394f918aa5b3741226a4bf33b9234126d89d69c9668cc99592d6ef081c8b6"
+  },
+  {
+   "name": "NFSU2_SITE_GRAPH_BUILD",
+   "kind": "code",
+   "va": "0x0057A72B",
+   "len": 32,
+   "sha256": "8a9a781dc9ca8bea6441091d950356cfeeaff3a77beed003b5ce5c0c3540fc4c"
+  },
+  {
+   "name": "NFSU2_FN_BARRIERS_TO_GRAPH",
+   "kind": "code",
+   "va": "0x005D9710",
+   "len": 32,
+   "sha256": "ad798e95cebff1983b86713541b9cd07257f8e0ddba6dfe16033525e4232ad33",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NODEFLAG_RESET",
+   "kind": "code",
+   "va": "0x005D9650",
+   "len": 32,
+   "sha256": "de43f5f46f1a51f4054ecd770a39d5ddd71e3580d96aff41cc3dd413e2988ddf",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CLEAR_LINKFLAG",
+   "kind": "code",
+   "va": "0x005D95F0",
+   "len": 32,
+   "sha256": "54eab766c97ab3b329f309a745112d70560863b9eb2c5a14e46c65af093518e9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARK_LINKED_NODES",
+   "kind": "code",
+   "va": "0x005DE5C0",
+   "len": 32,
+   "sha256": "1418572388b85f3ff3cb63dee285ed2f30560d4fad570a5b3cf57d79a07d75b6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DISABLE_ORPHANS",
+   "kind": "code",
+   "va": "0x005DE8D0",
+   "len": 32,
+   "sha256": "b7b3dc497caacc2cf81542bfa6e4c718809e870a2752ea3dba68a7c8becd3490",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PRUNE_INCREMENTAL",
+   "kind": "code",
+   "va": "0x005D8860",
+   "len": 32,
+   "sha256": "733321cd8ebd7722b5ec9e043bb50cd13b802db9ab618cb75f4bbeebdbfd9086",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PRUNE_RADIUS",
+   "kind": "code",
+   "va": "0x005E27D0",
+   "len": 32,
+   "sha256": "b2abdc1546a24dc5a540b5485c153ec67a223049abd78f418262837f42b64cb1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROP_A",
+   "kind": "code",
+   "va": "0x005E23D0",
+   "len": 32,
+   "sha256": "3028ce572b896081e3933e1232ae78da9115150258dd39bd4b4a6c6a11a52775",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROP_B",
+   "kind": "code",
+   "va": "0x005E1E80",
+   "len": 32,
+   "sha256": "ec6d2ae5b19ec65ec0f1c08c6e37de6052c5bbd7459ce137567d0c5d5cdee01e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROP_C",
+   "kind": "code",
+   "va": "0x005E2130",
+   "len": 32,
+   "sha256": "db0727bfa162f22f06062cab03ee403597ebebca82c04c4d389c635e28b90b88",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROP_FINISH",
+   "kind": "code",
+   "va": "0x005E2750",
+   "len": 32,
+   "sha256": "86fd993185ee32223cca113a82668e1fe25c1fdb1fd4ffb5b542e679bdf54d1a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STORE_STAGE_SETTINGS",
+   "kind": "code",
+   "va": "0x00512A70",
+   "len": 32,
+   "sha256": "9430827daed26fe2b18fa444afff4cb80f4f8137fa08ed68a0c518a82e008440",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_SPONSOR_BY_HASH",
+   "kind": "code",
+   "va": "0x00512990",
+   "len": 32,
+   "sha256": "7961a06671d925e44a22a9f073a963d35b45dcd5b0aceb537de24a3d88466134",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UPGRADE_AVAILABLE",
+   "kind": "code",
+   "va": "0x00515360",
+   "len": 32,
+   "sha256": "11a7b65434596a30960f49294cb0f59db8a829ba56e74885f733eff1770274ef",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_AVAILABLE",
+   "kind": "code",
+   "va": "0x0052A090",
+   "len": 32,
+   "sha256": "0e6865ea0838032a01af31567b2b2b92b73d6555e731517ede821393fc5f71e1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UPGRADE_AVAIL_UI",
+   "kind": "code",
+   "va": "0x0052A1A0",
+   "len": 32,
+   "sha256": "70a882b2ce85247c6fcfce145f466b8ac71b414874b19b93ae6af8a8495eb384",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GAME_MODE_MASK",
+   "kind": "code",
+   "va": "0x0050F0D0",
+   "len": 32,
+   "sha256": "a20b46632b0a07224261bcafb2b4ca04d55bc4d5be39a6aad76d5b36a224b8f6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BUILD_PERF_LIST",
+   "kind": "code",
+   "va": "0x00562790",
+   "len": 32,
+   "sha256": "6b8540e73990705698eebc401b05bd9250901765ff6948e564e9c8e50d021578",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UPGRADE_SLOT",
+   "kind": "code",
+   "va": "0x00501750",
+   "len": 32,
+   "sha256": "7598459bc6a5235cf36d310945e9ef373c8fe99409fb6ed6dc93e1240a72a572",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UPGRADE_VISUALPTS",
+   "kind": "code",
+   "va": "0x00501860",
+   "len": 32,
+   "sha256": "79b579beee9c5b54f8d16e6c5d28ac8865d3d94b30f7a15d77b8fe38346249a1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_PART_COST",
+   "kind": "code",
+   "va": "0x00514280",
+   "len": 32,
+   "sha256": "71ef8272c450ae75855b3146ddad6443bce4ea7e146a214faeb96bfd81015fef",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RACE_PRE_MOVIE",
+   "kind": "code",
+   "va": "0x004FFDD0",
+   "len": 11,
+   "sha256": "e1ffe823a20397af72aaee3425befde768a91b45dc30b7f48100096e9d24a911",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_SHOP_BY_HASH",
+   "kind": "code",
+   "va": "0x004FFE20",
+   "len": 32,
+   "sha256": "b1b36102140f6fd596b818e17c329689aa434a77dd6ea79cf8a0c0911d74f506",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_SPONSOR_WINS",
+   "kind": "code",
+   "va": "0x005005A0",
+   "len": 32,
+   "sha256": "a308c3071e2f3d19858931cf22db45edf598ee13b452cb700c283c6ddd88a928",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_URL_WINS",
+   "kind": "code",
+   "va": "0x00500520",
+   "len": 32,
+   "sha256": "793cc8ba2e577963f15d1de21b6c1d24ece1a4f2ebd620bf146cfd195277cd96",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_REGULAR_WINS",
+   "kind": "code",
+   "va": "0x005004D0",
+   "len": 32,
+   "sha256": "ca58a8a7f8579bbda3a31f435b6944a83a54c9bb08ec0831310b958e62afdcda",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_HIDDEN_OFFERED",
+   "kind": "code",
+   "va": "0x00500880",
+   "len": 32,
+   "sha256": "b5c0474bb306d6fe73c41229efbb81675a50791dfaadfdc51c20ccfb92ebd278",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_BIN34A15_BY_PART",
+   "kind": "code",
+   "va": "0x005000A0",
+   "len": 32,
+   "sha256": "8244ea04056f837dafce6d231cf97f849e71950ac0022851c8bdf63fe95dd1a6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_CAT_TO_UPGRADE",
+   "kind": "code",
+   "va": "0x005021C0",
+   "len": 32,
+   "sha256": "fefb769a39be1d95d46f9640e62069a6b681aeb784722404f5f98c65c22c3de0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INIT_SLOT_UPGRADE",
+   "kind": "code",
+   "va": "0x00501920",
+   "len": 32,
+   "sha256": "a6bd36809a22ca308f66956acfc1b4c2d81210c23dd1dee0fb1de4ed6630946b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_UPGRADE_ID_FOR_PART",
+   "kind": "code",
+   "va": "0x00501D70",
+   "len": 32,
+   "sha256": "23f04cea8560bad86e1b8c5c9fc7611bd3d836269fd2245c1e89a14189885cc7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_PART_BRAND",
+   "kind": "code",
+   "va": "0x004FFF40",
+   "len": 32,
+   "sha256": "c2ef584c11afc41f756b3241b5d8a87739dbcde57e24e178a5747ce5fccbaed4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_SHOP_BRAND_ICON",
+   "kind": "code",
+   "va": "0x0053B960",
+   "len": 32,
+   "sha256": "881d12dd7facaec3bc40bd4915b6843bd9637f491aa286e5106fb73a7d88817f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SPONSOR_SELECT",
+   "kind": "code",
+   "va": "0x00495D30",
+   "len": 32,
+   "sha256": "6041e8a48de527d33da7ae7ba4084e82e8ffb0d73a09433302ea31634742526a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BUY_PART",
+   "kind": "code",
+   "va": "0x00521B00",
+   "len": 32,
+   "sha256": "55920968c106948068a35c64ba8a3fe695a6f48c66b3d61c1bd82c7ff1561742",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_PERF_PART_OWNED",
+   "kind": "code",
+   "va": "0x00503E10",
+   "len": 32,
+   "sha256": "90fc7eae36a022f754cb906b9af559a0ef18bb35d034699d637842199c962135",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_CAREER_CAR",
+   "kind": "code",
+   "va": "0x00503680",
+   "len": 32,
+   "sha256": "62fb32fba703bb009aa6fcea4048f5c7c5e51c96bc469a1ac7b68bcac33de4f9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARPARTS_LOCATE",
+   "kind": "code",
+   "va": "0x00503B10",
+   "len": 32,
+   "sha256": "1429116fb982b712fd6922db3fc20a558579a9a8daabb7949e0cbac772bd9fe3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARPARTS_ISOWNED",
+   "kind": "code",
+   "va": "0x00503DB0",
+   "len": 32,
+   "sha256": "1d2e10489215495ccda004ff39c2fb67454a6ec0102f13c992545c7f4078976c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARPARTS_INIT",
+   "kind": "code",
+   "va": "0x00503E70",
+   "len": 32,
+   "sha256": "418e308558f9cf5ffb75cbaea35bfc167a255eda67b5262ceb8b3d6259a977f7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_OUTRUN_OFFER_MATCH",
+   "kind": "code",
+   "va": "0x00533A90",
+   "len": 32,
+   "sha256": "acceca63449ace0b030efa6a6b6e77a9d9b2be4b79dbbc29d30ccb122d203f1d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEND_UNLOCK_SMS",
+   "kind": "code",
+   "va": "0x005338C0",
+   "len": 32,
+   "sha256": "361eb5ad1919eba45322af6f4d5b2b25763b664d5f668c65909b34f274e34781",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_OFFER_ACCEPT",
+   "kind": "code",
+   "va": "0x00533BE0",
+   "len": 32,
+   "sha256": "057b8e7b6acf711e8844d9371498b38fd73f5584e45ef7a81e436da03655092c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_OFFER_BUILD_REWARD",
+   "kind": "code",
+   "va": "0x00533D20",
+   "len": 32,
+   "sha256": "dc02581c72a39d4e556b50a5f57b2ea674f8c9590cc162e671ec807b74f6fa3a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_OFFER_TICK",
+   "kind": "code",
+   "va": "0x005016A0",
+   "len": 32,
+   "sha256": "d6ccc9dac13227df1f2acb9d0c4d7184b864acfa319ab2ae924afc133e59cb89",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNIQUE_PART_CONFIRM",
+   "kind": "code",
+   "va": "0x00561720",
+   "len": 32,
+   "sha256": "3e69ff84654c7c4b5b299248ad86e182470d172d1f2f757d1a49c2986cad4cde",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MONEY_AFTER_PART",
+   "kind": "code",
+   "va": "0x005289F0",
+   "len": 32,
+   "sha256": "814e9ddac2854f2ea2ad9d2a267e5abbe118c22e19f36532d4a64ee5b04d56fa",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COSMETIC_INSTALL",
+   "kind": "code",
+   "va": "0x00503D50",
+   "len": 32,
+   "sha256": "24757fd3ac8fac9f1ac1ccc02c5f5d19f1e3ef2971a55f7598f388f2840dfca4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_INSTALL_BY_REC",
+   "kind": "code",
+   "va": "0x005A6320",
+   "len": 32,
+   "sha256": "326714d66668ca8803e0c314da9d7a7bf093ac862b530bd42a591c943c429803",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_INSTALL_BY_ID",
+   "kind": "code",
+   "va": "0x00599680",
+   "len": 32,
+   "sha256": "b8e18c573ab1690eeda9d4b488d13cf269f1734ec214218e4c81134f18c3c66a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_IS_INSTALLED",
+   "kind": "code",
+   "va": "0x00599610",
+   "len": 20,
+   "sha256": "b67aa4873db865242f08433955e731a24fc0fe93b3393961bc92cd33e8a8c8c4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_GROUP_COMPLETE",
+   "kind": "code",
+   "va": "0x00599630",
+   "len": 32,
+   "sha256": "db8552931e1531b1bd0f2c86e3fe4294f07b6317562124bf202493e20cd0b575",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_LEGAL",
+   "kind": "code",
+   "va": "0x005996B0",
+   "len": 32,
+   "sha256": "9769d0698dba1fc7ef6828f6c9cdbbcf594b548529d4338c76d5139e617375e6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PART_CATEGORY_LEVEL",
+   "kind": "code",
+   "va": "0x005A6580",
+   "len": 32,
+   "sha256": "471e3eb440c477c9946d9e9f020d9d8faac54394ad8d99a87a9f48a6f5a0b0f6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_ROW_ACTION",
+   "kind": "code",
+   "va": "0x0055A230",
+   "len": 32,
+   "sha256": "f32355249fe377a6b4e17ee5d2b49c9a0d44ae447b6d620e41c597488647322b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKG_ROW_ACTION",
+   "kind": "code",
+   "va": "0x00559F80",
+   "len": 32,
+   "sha256": "b28b531039fa7559d80c173dabc9d2cbd8e121f77a7cdbae4248635a42fbb38b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_ROW_GREY",
+   "kind": "code",
+   "va": "0x00530610",
+   "len": 32,
+   "sha256": "bd1527a7129373a230919b19f33d0b10508b9d32a4fbc797180cac190e240484",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_OWNED",
+   "kind": "code",
+   "va": "0x00530350",
+   "len": 32,
+   "sha256": "6730b90db8b0f835613eb5ee9b99966eb5a549c98de93e8f7aef13355133d4ef",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKG_ALL_INSTALLED",
+   "kind": "code",
+   "va": "0x00521B90",
+   "len": 32,
+   "sha256": "ccdbb5715c7a086e7d5775626ae0be8b9704c3f7395b41f63d9f98ec5d02cc94",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKG_ALL_OWNED",
+   "kind": "code",
+   "va": "0x0053B5E0",
+   "len": 32,
+   "sha256": "18e4fc0671513013af7c227f7838bcb51f7f7a410ed5ffc170bf7d26a1ce4441",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SELECTED_PART_REC",
+   "kind": "code",
+   "va": "0x0050F270",
+   "len": 24,
+   "sha256": "01c383d293fed978992ab9c10f3a1f260bae7cf98df783236ac6339d92e35354",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INSTALL_ONE",
+   "kind": "code",
+   "va": "0x005213D0",
+   "len": 32,
+   "sha256": "e672391499d5e299916655a3e097dad1ce37446314523d2fd2468494a59ae41a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INSTALL_GROUP",
+   "kind": "code",
+   "va": "0x00521340",
+   "len": 32,
+   "sha256": "ad53d6c28f2b32922b8904a6f5b620a1f2494ffc088da75e9abba7f034d8cc02",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BUY_PACKAGE",
+   "kind": "code",
+   "va": "0x0054FE50",
+   "len": 32,
+   "sha256": "eda603f8f9ed13e914ef1f7fc082e14318dafd6382942d3aba9b8b54a332d738",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_ROW_PAINT",
+   "kind": "code",
+   "va": "0x0053B870",
+   "len": 32,
+   "sha256": "1ea90c8b7f3c2ce2045b264b48346f4ebf99f422da9a7bdcee9691a293cf459d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKG_MEMBER_PAINT",
+   "kind": "code",
+   "va": "0x0053B7B0",
+   "len": 32,
+   "sha256": "f8d62469d6c136c17b9097f24b1ee16f449ee40c6c14c431ada640ca5a0f0927",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BUYSCREEN_MSG",
+   "kind": "code",
+   "va": "0x00569EE0",
+   "len": 32,
+   "sha256": "d528892088bcce533964f3a37c905094e7e6efb1a8b8bc027d7caa8cd980c300",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKGSCREEN_MSG",
+   "kind": "code",
+   "va": "0x00561D10",
+   "len": 32,
+   "sha256": "01bd3a61e00856ce121c382eb3738b9b01feb57660ac3e087188f9a3595c71f2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKGSCREEN_UPDATE",
+   "kind": "code",
+   "va": "0x005620D0",
+   "len": 32,
+   "sha256": "1601b86fb8298d976945c0d35a1fd57998717de8551a60c83c52a91321321279",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKGSCREEN_REFRESH",
+   "kind": "code",
+   "va": "0x00562530",
+   "len": 32,
+   "sha256": "b035b8635597e32f39021b8a1d09db9936544050fb5dcf3b627eaebdf4c3ebf3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKG_REPAINT",
+   "kind": "code",
+   "va": "0x0053B6F0",
+   "len": 17,
+   "sha256": "c8a8f08a075b563c7ac11e9eb84b259b22a8435adbe9bcc3585f77791f9334ee",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PKG_TAIL",
+   "kind": "code",
+   "va": "0x00538C00",
+   "len": 32,
+   "sha256": "b2413399eabbaeae9dd1839466ac481b3f81ed21aa3b3e2652b8c607f4893c73",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VT_PART_ROW_ACTION",
+   "kind": "data",
+   "va": "0x0079B624",
+   "len": 16,
+   "sha256": "0c0e036c171342ac63decaac2415dee37f68f8b5a1d8a1e51a214885bef9b249"
+  },
+  {
+   "name": "NFSU2_VT_PART_ROW_PAINT",
+   "kind": "data",
+   "va": "0x0079B62C",
+   "len": 16,
+   "sha256": "bb9be049f62b786686f89cdec2e088266b6c837f3ed2e7306b4fc037359252da"
+  },
+  {
+   "name": "NFSU2_VT_PART_ROW_GREY",
+   "kind": "data",
+   "va": "0x0079B648",
+   "len": 16,
+   "sha256": "d11fd1f469e60404f44d2290b5c2b07e5e77ce2beef11eba4a360b4794b6aeb6"
+  },
+  {
+   "name": "NFSU2_VT_PKG_ROW_ACTION",
+   "kind": "data",
+   "va": "0x0079B610",
+   "len": 16,
+   "sha256": "1c9f3a39823c14cb0e101788655adbb01a225c48046f16868855b04978a1d0a1"
+  },
+  {
+   "name": "NFSU2_VT_PKG_MEMBER_PAINT",
+   "kind": "data",
+   "va": "0x0079B5C4",
+   "len": 16,
+   "sha256": "2cf12f6648e2def6216b9fa0fe2d80ed6b4c4fbd5a00f9a7db75af475b783626"
+  },
+  {
+   "name": "NFSU2_VT_BUYSCREEN_MSG",
+   "kind": "data",
+   "va": "0x0079D8C4",
+   "len": 16,
+   "sha256": "c34d5d02b9b46a53def4165cb05427050ae9fa19178fa464868e8914e256fa56"
+  },
+  {
+   "name": "NFSU2_VT_PKGSCREEN_MSG",
+   "kind": "data",
+   "va": "0x0079D2D8",
+   "len": 16,
+   "sha256": "c502d1d485f80ace5fd606dc9b49bd05df66f43c9d4baf17ff07babcfb5720e0"
+  },
+  {
+   "name": "NFSU2_VT_PKGSCREEN_UPDATE",
+   "kind": "data",
+   "va": "0x0079D2E0",
+   "len": 16,
+   "sha256": "078ce094c6fa5ab3ef00daf19805e52e1d99eb7a8b08886304bc03372599514c"
+  },
+  {
+   "name": "NFSU2_FN_DIM_PKG",
+   "kind": "code",
+   "va": "0x0053B690",
+   "len": 32,
+   "sha256": "d5cf15fd9cdb951c79fc36ca75f74bcc2f089b3c301f8a1d4b8c43c46ecdadaa",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNDIM_PKG",
+   "kind": "code",
+   "va": "0x0053B6C0",
+   "len": 32,
+   "sha256": "85397fce8109b90bbe90180878846bb9f510056aa32c21918e57c5b6be494a46",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DIM_BUY",
+   "kind": "code",
+   "va": "0x0053B710",
+   "len": 32,
+   "sha256": "c2140dbd93e077cc3e521b481e1ff4284e2da6b1af719aad6bd8ab06a5042edd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNDIM_BUY",
+   "kind": "code",
+   "va": "0x0053B740",
+   "len": 32,
+   "sha256": "c5b492f3a015d029a59d9305160575b4ccaeb8f793eea30b3a0ad5d2cd917dc6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_STR_PURCHASED",
+   "kind": "string",
+   "va": "0x0079B5F8",
+   "len": 9,
+   "sha256": "5fa14d9aa5232fc0768296f8f313c29cee57f9543bb7a03341a239814a7becd4"
+  },
+  {
+   "name": "NFSU2_STR_DIM",
+   "kind": "string",
+   "va": "0x0078FEB8",
+   "len": 3,
+   "sha256": "ea53b1cb304d7da0226fc28849e38beec99a47e96fee2e19acc1ae17ceeae0f4"
+  },
+  {
+   "name": "NFSU2_STR_DIM2",
+   "kind": "string",
+   "va": "0x0079D2EC",
+   "len": 4,
+   "sha256": "5f4344a2bc934e8221ca650474fc2e80ec56c8da30bab94d616ad7a079c3d88a"
+  },
+  {
+   "name": "NFSU2_STR_UNDIM",
+   "kind": "string",
+   "va": "0x00790CEC",
+   "len": 5,
+   "sha256": "792ac1e413a7edee2f2f7ad08dbb3ca8e675c592660b30833dd4f0e55025499c"
+  },
+  {
+   "name": "NFSU2_STR_UNDIM2",
+   "kind": "string",
+   "va": "0x0079D7D8",
+   "len": 6,
+   "sha256": "ac5487d63469a531b0e3190f7f0546368a9398f6dabb5a30a5b45e2c74ce2155"
+  },
+  {
+   "name": "NFSU2_STR_UNHIGHLIGHT",
+   "kind": "string",
+   "va": "0x0078F21C",
+   "len": 11,
+   "sha256": "c7555bfbd6442574135a805f564ac9ffb9f813d069ef8b31262d08f31c690ae3"
+  },
+  {
+   "name": "NFSU2_STR_MONEY_FMT",
+   "kind": "string",
+   "va": "0x0078F744",
+   "len": 3,
+   "sha256": "6ef6ec85ed76f1753004a4df613028fbe88a7d762e858d1b7a74dbc5fe7ed9fb"
+  },
+  {
+   "name": "NFSU2_STR_EMPTY",
+   "kind": "string",
+   "va": "0x00783FE5",
+   "len": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "name": "NFSU2_HASH_CASH_LABEL",
+   "kind": "hash",
+   "value": "0xEB3A688A",
+   "source": "PLAYER_CASH"
+  },
+  {
+   "name": "NFSU2_HASH_PKG_PRICE",
+   "kind": "hash",
+   "value": "0x0380B632",
+   "source": "PRICE"
+  },
+  {
+   "name": "NFSU2_LABEL_NOT_ENOUGH_MONEY",
+   "kind": "hash",
+   "value": "0xD1AC60BE",
+   "source": "CUSTOMIZE_NOT_ENOUGH_MONEY"
+  },
+  {
+   "name": "NFSU2_LABEL_DISCOUNT_NA",
+   "kind": "hash",
+   "value": "0xA4C02484",
+   "source": "DISCOUNT_NOT_APPLICABLE"
+  },
+  {
+   "name": "NFSU2_HASH_SHOP_CC_MEGALOW",
+   "kind": "hash",
+   "value": "0x7FC8D0D0",
+   "source": "CC_MEGALOW"
+  },
+  {
+   "name": "NFSU2_FN_VEH_REFRESH",
+   "kind": "code",
+   "va": "0x005B4FC0",
+   "len": 32,
+   "sha256": "5bf3677512b6eaf483f2e744d2efd23245b39d929b234ba49c51763623b36297",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_BUTTONLESS",
+   "kind": "code",
+   "va": "0x005582A0",
+   "len": 32,
+   "sha256": "525645a514f6334308c6899e5e43f895d5f0925d099333b5e0783cd8c0ab0e88",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_LANG_1BTN",
+   "kind": "code",
+   "va": "0x00558430",
+   "len": 32,
+   "sha256": "d04f8141039c91a1caaac6bf359a0a5b5ebda0deb52a676334ee791b5abd65cf",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_LANG_2BTN",
+   "kind": "code",
+   "va": "0x00558790",
+   "len": 32,
+   "sha256": "425b0c9b2317d6a4f4af0f93133a9a022495eadfa9ec84bfd1db208371854fd3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_DISMISS",
+   "kind": "code",
+   "va": "0x00540A60",
+   "len": 32,
+   "sha256": "e5bc0463840fbd19c95cbc1ef0ccf0e201916a47e9f6f5a0995ae6c9f521ac58",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_PICK_TEMPLATE",
+   "kind": "code",
+   "va": "0x00526C40",
+   "len": 32,
+   "sha256": "542ce835f2d3f1065e902da0cb177a7355e04a94d53983bd8f064b4c38400829",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_TEXT_1BTN",
+   "kind": "code",
+   "va": "0x00558390",
+   "len": 32,
+   "sha256": "3767f3c521b93bad16a9c5afea2b467d0e25ebb763a65b3f62dc7fe2eb4c212d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DLG_TEXT_2BTN",
+   "kind": "code",
+   "va": "0x00558680",
+   "len": 32,
+   "sha256": "71a82ff1deaa5b8aac8eb4a34b8db2c944c6eeb7def26745b0045cfe376713ee",
+   "start": true
+  },
+  {
+   "name": "NFSU2_STR_DLG_SMALL",
+   "kind": "string",
+   "va": "0x0078FA24",
+   "len": 23,
+   "sha256": "009b01716521a8d0553b91729e1a604af369c6fba9fcf1f053e4beacb8715839"
+  },
+  {
+   "name": "NFSU2_LABEL_YES",
+   "kind": "hash",
+   "value": "0x0000F770",
+   "source": "YES"
+  },
+  {
+   "name": "NFSU2_LABEL_NO",
+   "kind": "hash",
+   "value": "0x0000061C",
+   "source": "NO"
+  },
+  {
+   "name": "NFSU2_FN_CARLOT_MSG",
+   "kind": "code",
+   "va": "0x004ED9E0",
+   "len": 32,
+   "sha256": "83c00047bafeb3a42f6e4cd1277288d9ccad9617b53d33aaff9239766b2ce78d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BUY_CAR",
+   "kind": "code",
+   "va": "0x00496050",
+   "len": 32,
+   "sha256": "71ebc1ef2fed456efa2241eaf4aa3174db5d7f61e9599eb455161bc65ff5a889",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_INTO_SLOT_TRADE",
+   "kind": "code",
+   "va": "0x00534950",
+   "len": 32,
+   "sha256": "8d06202e0c89b9c9a3f0da804727b52b0ce12e81389772e994b010a92f051ac4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_INTO_SLOT_NEW",
+   "kind": "code",
+   "va": "0x005348E0",
+   "len": 32,
+   "sha256": "79f63d74f521cfca5a8ce41f2cde2f4efdab6293814f040f4dca1a944d535b75",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BUY_CAR_INTO_SLOT",
+   "kind": "code",
+   "va": "0x00541540",
+   "len": 32,
+   "sha256": "d193bffa4289cb08f3d689af6738e9a46b1311dd55b409f0565e0009bb5ed0db",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INIT_FROM_STOCK",
+   "kind": "code",
+   "va": "0x00516B90",
+   "len": 32,
+   "sha256": "0139346fdc12be824c5d36b1c75c9e93519960fd98c7fb26cc5b3302e88d944e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOCK_NEXT_CAR_SLOT",
+   "kind": "code",
+   "va": "0x005284D0",
+   "len": 32,
+   "sha256": "39f54bd0187ad787742eb36584d47a9aa4ff08aa0390139333e5c63d1aeb53eb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SIGN_SPONSOR",
+   "kind": "code",
+   "va": "0x00532CF0",
+   "len": 32,
+   "sha256": "bdf61e0f7da060f9c5915f0c996c2776ff1766b9523ab1820fa2e86ef8f11be7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CLEAR_CAREER_CARS",
+   "kind": "code",
+   "va": "0x00516480",
+   "len": 32,
+   "sha256": "0fabe08264ccd195e854a755b0071121db2ce3dd4371d03a4d5440f6c8d294e1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARECAR_SAVE",
+   "kind": "code",
+   "va": "0x00516620",
+   "len": 32,
+   "sha256": "c38e2e9d29704a001ed98f62fa5e309c4131d6fe8028878348f2d66047ecef49",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_FREE_SLOTS",
+   "kind": "code",
+   "va": "0x00495F70",
+   "len": 32,
+   "sha256": "4451e6dd5b77ef99080346fc5e2ff7729485e5186782f002640a52b67e71ebc9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIRST_FREE_SLOT",
+   "kind": "code",
+   "va": "0x00495FD0",
+   "len": 32,
+   "sha256": "c6bf8f4940ce87852d45cce3d93cb8da0b7ee458b2fd746d9b422d14835759a9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_CAR_COLLECTION",
+   "kind": "code",
+   "va": "0x00495240",
+   "len": 32,
+   "sha256": "ec55ced7ecdc7a9834c7add3325a49a2926598f51b963aa6b450d148e3c54363",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_CAR_WITH_FLAG",
+   "kind": "code",
+   "va": "0x005162D0",
+   "len": 32,
+   "sha256": "1afe47f54df741ceaa3556380997f46ea570e4f36d0c01eff8155589452c1289",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_CAREER_SLOT",
+   "kind": "code",
+   "va": "0x00516340",
+   "len": 18,
+   "sha256": "77620176765712f286b807b32c8dd53b1c428a0676cdcf96d2c8d056f3dd7f3b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_STOCK_CARS",
+   "kind": "code",
+   "va": "0x00516500",
+   "len": 32,
+   "sha256": "ebf7c122a021937a121c71e4989c90ccc1780f78561e8e47a9e72bdf2bf43342",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_AVAIL_CARS",
+   "kind": "code",
+   "va": "0x00534850",
+   "len": 32,
+   "sha256": "51f85dbf7ccce3a0774153371c0a97e9c0b509a4164fa65b33addb2cb7b06e51",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARSELECT_BROWSE",
+   "kind": "code",
+   "va": "0x004E22E0",
+   "len": 32,
+   "sha256": "7c87058173e81735a47e8ee145e67c10c3bc30024d2d66c4640b16ee137d1cfc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARLOT_OWN_BROWSE",
+   "kind": "code",
+   "va": "0x004E0160",
+   "len": 32,
+   "sha256": "20e86fa6b9201d0a9e4af5cdf3ea1400a595c004703b64bcfea8f877db7f37d6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AVAIL_STOCK_CARS",
+   "kind": "code",
+   "va": "0x00513C50",
+   "len": 32,
+   "sha256": "3cd18a44b06aff56cbfbb0327d641efaa3437a01eb4ca1bbb34ea22119749dab",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARLOT_BROWSE",
+   "kind": "code",
+   "va": "0x004DF9C0",
+   "len": 32,
+   "sha256": "32ba8615c8b16446e63513283b395a6947cf208f4c1fe1c15370fd55e7dfd6e1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_IN_AVAIL_LIST",
+   "kind": "code",
+   "va": "0x004AFF40",
+   "len": 32,
+   "sha256": "99dcc1c82832500e08898a43d82fe3bdb1b2e7d2a6eda1445a819defce25ab6a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_CAR_UNLOCKED",
+   "kind": "code",
+   "va": "0x00534180",
+   "len": 32,
+   "sha256": "cee354cd1011ac79317a1f82327ca2edb570c76c4b28b57168908bae32b6861f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_UNLOCKED_COLL",
+   "kind": "code",
+   "va": "0x00529F70",
+   "len": 32,
+   "sha256": "70b83f4d68002fbb925c37735e385c2639e8d70a1427b1f60252203a239ac006",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_REGION_OK",
+   "kind": "code",
+   "va": "0x005022C0",
+   "len": 32,
+   "sha256": "2435f9e00dfbfa7caa853b03ac9acc71eb59fbfacf5f20245bb11637214e83e5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_CAR_TYPE_BY_NAMEHASH",
+   "kind": "code",
+   "va": "0x00610130",
+   "len": 32,
+   "sha256": "5c1e0a3290be894fdd34bd849f8cb99b47cd6e18b6888beb1649b978a60d64d9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GEOMETRY_EXISTS",
+   "kind": "code",
+   "va": "0x00610180",
+   "len": 30,
+   "sha256": "b728c03f1c2122836c8ff2798e62773cb67a4b39f2f7f3efc1fb6e9d93689842",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_GAME_REGION",
+   "kind": "code",
+   "va": "0x00570A30",
+   "len": 8,
+   "sha256": "8bcb7932ae180bebef0c216f7dc2753910f31eaf091bdf162dc51bc5a5b9219a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_BIN_34A10",
+   "kind": "code",
+   "va": "0x00512C00",
+   "len": 32,
+   "sha256": "20b95930252a7870ce64bce051a9729e01c0cffb97898cec04f4d4fa76c346d4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_ACTIVE_CAR_SLOT",
+   "kind": "code",
+   "va": "0x00500BD0",
+   "len": 20,
+   "sha256": "7bdb52b1a2eb0295e8c7d4a925f6706fb5579653862da9a9971923e82a00dd29",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_ACTIVE_CAR",
+   "kind": "code",
+   "va": "0x00513C30",
+   "len": 18,
+   "sha256": "cb3ecbdbfe877e40676d817e0495075b93602184cd566003fd48756889f16cc4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_LABEL_CAR_LOT_MUST_BUY",
+   "kind": "hash",
+   "value": "0x272EBEBA",
+   "source": "CAR_LOT_MUST_BUY"
+  },
+  {
+   "name": "NFSU2_FN_APPLY_VISUAL",
+   "kind": "code",
+   "va": "0x00503880",
+   "len": 32,
+   "sha256": "5ed158adae33b0752e0acae9e52dc080d5fbb971a5d079e1cfdca451458cd9fd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_CARINST_CTOR",
+   "kind": "code",
+   "va": "0x005F0D00",
+   "len": 25,
+   "sha256": "316373f0c30584a5941710e57c567128f06b45ab06b639b5f6f3b4ca3820b3cb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STOCKCAR_APPLY",
+   "kind": "code",
+   "va": "0x00503A80",
+   "len": 32,
+   "sha256": "dbabb7a8d1d1d86684cccb4fcf3b05cee416ad87ef162f1143a4df65033cc843",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SPONSORCAR_APPLY",
+   "kind": "code",
+   "va": "0x005039D0",
+   "len": 32,
+   "sha256": "2f49517e5aff4d53b541252df8d7b808d79c8566f2667867947a792b71b74868",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_TUNING18",
+   "kind": "code",
+   "va": "0x00516AC0",
+   "len": 32,
+   "sha256": "d20ce399da1b32c6a3aaf1fa6070e5809ecc5014cce265c77bb7bc0bc5235d07",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_TUNING",
+   "kind": "code",
+   "va": "0x00516CA0",
+   "len": 32,
+   "sha256": "cf1f9fd3382c96983194de4707289a6b73579dbf14d807997cc4bc7306d2d440",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MENUCAR_REFRESH",
+   "kind": "code",
+   "va": "0x00639CE0",
+   "len": 32,
+   "sha256": "4d66047c69c424ffad33156315f29a3fbdf5ce831fdd7e52c2e12c32955c5a3c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COPY_TUNING_FROM",
+   "kind": "code",
+   "va": "0x00503950",
+   "len": 32,
+   "sha256": "5ceee50175029ee5a7ff7b28b0d78db7e8185e4f99565d65262556a7bd8bda9a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CALC_VISUAL_REP",
+   "kind": "code",
+   "va": "0x005234C0",
+   "len": 32,
+   "sha256": "aa61447868d9858f142be6f8513b3a87ff1a05fd57525190dc8343de8f38ffd5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_F32_MINUS_ONE",
+   "kind": "data",
+   "va": "0x007842A0",
+   "len": 16,
+   "sha256": "42ea83eba9c2e4b4bd9e75843eae0cfe4ba0b983d863134a9e0598e6ebee8c9c"
+  },
+  {
+   "name": "NFSU2_VTABLE_TUNEDCAR",
+   "kind": "data",
+   "va": "0x0079B12C",
+   "len": 16,
+   "sha256": "add2f5eb59186e2571d0475c66ee1bf68bbc5c9bbf7623e4e5f8db0d09e69d08"
+  },
+  {
+   "name": "NFSU2_FN_IS_RACE_UNLOCK_COND_MET",
+   "kind": "code",
+   "va": "0x00513510",
+   "len": 32,
+   "sha256": "0f7c2e9c0212e121667757acb37de50bd2d315ecfe5f4cf524215ff97bba481f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_HASH_DDAY_EVENT_A",
+   "kind": "hash",
+   "value": "0xDD60E402",
+   "source": "DDAY_EVENT_A"
+  },
+  {
+   "name": "NFSU2_HASH_DDAY_EVENT_B",
+   "kind": "hash",
+   "value": "0xDD60E403",
+   "source": "DDAY_EVENT_B"
+  },
+  {
+   "name": "NFSU2_HASH_CC_CAR_LOT_1",
+   "kind": "hash",
+   "value": "0xEC17E618",
+   "source": "CC_CAR_LOT_1"
+  },
+  {
+   "name": "NFSU2_HASH_CRIB_1",
+   "kind": "hash",
+   "value": "0x55446B8F",
+   "source": "CRIB_1"
+  },
+  {
+   "name": "NFSU2_FN_SHOPTYPE_DISPATCH",
+   "kind": "code",
+   "va": "0x00528560",
+   "len": 32,
+   "sha256": "5bd9ea080096090fbb3d6e1b24faf21996a853de8620456c28d0666ffcfd1f32",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_SHOP_SCREEN",
+   "kind": "code",
+   "va": "0x0050E2E0",
+   "len": 32,
+   "sha256": "52f386f398851c3b866418c528874f054e44fe087a45d983fa0856aa2bfc3299",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_MODE_SCREEN",
+   "kind": "code",
+   "va": "0x0050E320",
+   "len": 32,
+   "sha256": "884f7f255ffc3c0d61bfb007ba8cbf3145c9ff07a9d1a26a7414ae5a646095e5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_SET_MODE",
+   "kind": "code",
+   "va": "0x00520420",
+   "len": 32,
+   "sha256": "cf683b1c844fef3fbf2a1b7899dc2d306b745ccdd2ebfd220f4e5a7e45034f81",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_SHOP_CRASH",
+   "kind": "code",
+   "va": "0x0052049F",
+   "len": 32,
+   "sha256": "35660138496854c4645af55bbc8944d26e54817f8f453dbb8974eb8bc237c699"
+  },
+  {
+   "name": "NFSU2_FN_ON_SHOP_ENTER",
+   "kind": "code",
+   "va": "0x0054CAF0",
+   "len": 32,
+   "sha256": "d2b9031bca83b8266c7b0f048916d84e7046e440a441e6077ff1dddec8d8986f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_ENTER_ENTRY",
+   "kind": "code",
+   "va": "0x00499470",
+   "len": 32,
+   "sha256": "fb0ba750b5d8ac9035b77507679758f8c3469e10ec7fd2d13336cbcd45ffabfb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_TRIGGERED_BY_SHOP",
+   "kind": "code",
+   "va": "0x004FFDE0",
+   "len": 32,
+   "sha256": "a395b9f48e0eff27e94b9de65f091287bf4baf53a98f9377d8d00c23b3d51e89",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ON_RACE_FINISHED",
+   "kind": "code",
+   "va": "0x00541420",
+   "len": 32,
+   "sha256": "ff2714157e19f9641d9380c5fe2ad0d914a5807bab69acab4734cd6ab03beee3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_PENDING_RACE",
+   "kind": "code",
+   "va": "0x005410E0",
+   "len": 32,
+   "sha256": "cc92669bca67f525f6ecdb437a9eebcf65f9fd929c95ddce08490344dd225a48",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REVEAL_SHOP",
+   "kind": "code",
+   "va": "0x00512FF0",
+   "len": 32,
+   "sha256": "6b0426056aa8e2ba8988171d309dce1dda1bcd461b29e49d931777bfcf977a27",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HAS_SHOP_BEEN_ENTERED",
+   "kind": "code",
+   "va": "0x00500460",
+   "len": 32,
+   "sha256": "7bf65af5f4bb18a3d9b49d6b5274afc0572ac8fcf99c456e386106d14fc007ec",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STAGE_ADD_RACE",
+   "kind": "code",
+   "va": "0x00513390",
+   "len": 32,
+   "sha256": "047cb3e9914131a415387d69d1b5e12cb47091d5c179c70c2659d75028314fa5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_INIT_ON_PROFILE_LOAD",
+   "kind": "code",
+   "va": "0x00532830",
+   "len": 32,
+   "sha256": "f20b8baa56bff7093e8aaabf1a0566ca38777649e47eaa0b16e342e2212bb719",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DDAY_RESUME_NODE",
+   "kind": "code",
+   "va": "0x0054AF80",
+   "len": 32,
+   "sha256": "be8bfdf9097f67f18d4ed4762b8bc8d2938fb0fa5e0d3aabe043dc1361fb03ad",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_LOAD_SPAWN",
+   "kind": "code",
+   "va": "0x005404A0",
+   "len": 32,
+   "sha256": "505bdd04047136ca392c303c71d6a0e0a87fe98e627fb7ad86f2adf79eb0d236",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_LOAD_SPAWN_B",
+   "kind": "code",
+   "va": "0x00540780",
+   "len": 32,
+   "sha256": "ba0cf358dc0c8770f0ea60c30a5755d2381cbc2e66beb192009462ef98aeac7c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RETURN_TO_WORLD",
+   "kind": "code",
+   "va": "0x00552C80",
+   "len": 32,
+   "sha256": "ed8fadc550b3fb4870ef626e52c52bade4962d49a5a59b0c375592cf12199659",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ON_RACE_ACCEPTED",
+   "kind": "code",
+   "va": "0x00541160",
+   "len": 32,
+   "sha256": "021dfd12a1b76224bd3b5dac85e2c8a84a63de6acfd9f88020872cd0a05ef29b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CSHASH",
+   "kind": "code",
+   "va": "0x0043DB50",
+   "len": 32,
+   "sha256": "951c69e8b10372ae1bb86d5d0c47e42e4c63846ecfa1834c8478e8ebb2c1d580",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_RACE_BY_HASH",
+   "kind": "code",
+   "va": "0x004FFC90",
+   "len": 32,
+   "sha256": "84720a342d25b1e27dbeb010df500629ea39bc0e2b5dd826fb4f29c62f96f7dd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_RACE_FOR_MARKER",
+   "kind": "code",
+   "va": "0x00527780",
+   "len": 32,
+   "sha256": "f4fee489479cf9484c6727eb6d6401fd7b01df197365674635ace09cb7e9cd21",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REBUILD_OFFERED",
+   "kind": "code",
+   "va": "0x00527D30",
+   "len": 32,
+   "sha256": "e40d204cd44a30df1254ee1e54bdc565d52b729ddf7968e5ebc9e0418b6ba415",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAREER_REFRESH",
+   "kind": "code",
+   "va": "0x00533310",
+   "len": 32,
+   "sha256": "81d318b46a93e435a7ca3ee062e762c62cfa0052d846afea3fe0058cebe0debb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DROP_ICON_CACHE",
+   "kind": "code",
+   "va": "0x004F92A0",
+   "len": 32,
+   "sha256": "c854b9b390975474d3dd8ebb61245e0f21003efd9da770548ec6b893681718b2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOG_FIND",
+   "kind": "code",
+   "va": "0x00500B80",
+   "len": 32,
+   "sha256": "cd8720899a243c9a0c182db0fa07699d5a7142a243bfa2c87f900f288849b220",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOG_FIND_OR_ADD",
+   "kind": "code",
+   "va": "0x00512F10",
+   "len": 32,
+   "sha256": "3a52f9c9becb3b1a53925b3c2e6bd5b34b0ca5a76e87e26249f818bdff712293",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOG_FIND_ENTRY",
+   "kind": "code",
+   "va": "0x005003B0",
+   "len": 32,
+   "sha256": "cd8720899a243c9a0c182db0fa07699d5a7142a243bfa2c87f900f288849b220",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STAGE_INCREMENT",
+   "kind": "code",
+   "va": "0x00532C60",
+   "len": 32,
+   "sha256": "1986fc4a45e9fe2ea1bb8890a6054a8c5242cf0c80ccc42c1eacd95736edc1c7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_CURRENT_STAGE",
+   "kind": "code",
+   "va": "0x00528320",
+   "len": 32,
+   "sha256": "22d45945fb9b8ffc2ae57bb0e13dc88750cb6afa072eacf33aa4a4149165f410",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STAGE_REQ_DONE",
+   "kind": "code",
+   "va": "0x00513490",
+   "len": 32,
+   "sha256": "42ab2557dd809e1c36d0e6a5ccfd5f4d1b227eef14b3caf4bf6e97b37599db8f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STAGE_ALL_RACES",
+   "kind": "code",
+   "va": "0x005130A0",
+   "len": 32,
+   "sha256": "5d2468b819ddd8e023d75a7adb6bd2f2bb7b92499f6a53d2e539e3cd2703ba32",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOULD_SHOW_SHOP",
+   "kind": "code",
+   "va": "0x00513110",
+   "len": 32,
+   "sha256": "e16bcf24a6744dc252778710a8b24c5b978a40719be1d9a2c5649d6e24839f4c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARKER_PROXIMITY_TICK",
+   "kind": "code",
+   "va": "0x005EB040",
+   "len": 32,
+   "sha256": "d2254006c39c20fa4aa806b30f1b5d28839ef31fa4ef42487bc0cbb68ea66463",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARKER_ENTER",
+   "kind": "code",
+   "va": "0x005EAFB0",
+   "len": 32,
+   "sha256": "7b9ad1d93711912d4217106c4ae4b629a667c90bbff3ca672e08abe9e300a876",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARKER_LEAVE",
+   "kind": "code",
+   "va": "0x005EAF30",
+   "len": 32,
+   "sha256": "5dd972fe41bc30760178d77551a2a796d83493f110dcecd31580aa1cf9bd15da",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIRST_MARKER_OF_TYPE_AT",
+   "kind": "code",
+   "va": "0x005D9C70",
+   "len": 32,
+   "sha256": "a65ff3ad0cf25211e2a6eae01918ac24bf274d33b6e7a5073ed99ad8a1fc1955",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARKER_AT_POS_TYPE",
+   "kind": "code",
+   "va": "0x005D9BF0",
+   "len": 32,
+   "sha256": "0f7a400737dd7e4aa1ed879c38f5d0590e09340782c28760bd5c10fccd052802",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POS_IN_AABB2D",
+   "kind": "code",
+   "va": "0x0043D410",
+   "len": 32,
+   "sha256": "2130786507ac4cc1bd6b2689e313463ce3ecfdd61cc7a91ee191bf484dc3679e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POS_IN_POLYGON",
+   "kind": "code",
+   "va": "0x0043D890",
+   "len": 32,
+   "sha256": "320b5a3dfa1814dd8a044f7dcdc3ff199196b85ffd95a9bccbd9c1b5e32c456d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_QUERY_MARKER",
+   "kind": "code",
+   "va": "0x00527800",
+   "len": 32,
+   "sha256": "515ee60f50edb0b2a4b2c9d6ea6a15173fa2c0537ab5a06c61993b714b84a4ca",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_SHOP_FOR_MARKER",
+   "kind": "code",
+   "va": "0x004FFE60",
+   "len": 32,
+   "sha256": "8cfa2a62d7311cd24078030f86dc7ded109854fe3aea0bb3e15b9cb2fd545963",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARKER_OBJECTIVE_GATE",
+   "kind": "code",
+   "va": "0x00532A50",
+   "len": 32,
+   "sha256": "29088befcdc5b17ed13e28f5c361106740951f4987fa97c68e7841ad9514d418",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MARKER_PUBLISH",
+   "kind": "code",
+   "va": "0x00532B10",
+   "len": 32,
+   "sha256": "650cbd013238cf69579ec22a11ee10ffe484fba40ec673bd303a198189d77ad0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_PROX_COMMIT",
+   "kind": "code",
+   "va": "0x00514FD0",
+   "len": 32,
+   "sha256": "1080a645e9c1f1003b5bb8dec0ca3bc6e17b22deef4b0aa2aaacf113389c89bc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_DIALOG_ACCEPT",
+   "kind": "code",
+   "va": "0x00499640",
+   "len": 32,
+   "sha256": "47114f9e8bfa08990b2f0255ed53596c5cbe6ddcd3f31b8bcfcf8d24e0ec6b66",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_EXTRA_COND",
+   "kind": "code",
+   "va": "0x00512870",
+   "len": 32,
+   "sha256": "27021d6d9202695ddf949707be87323e2aef32c52307733529c418dbf0a134e4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COUNT_SPONSORS",
+   "kind": "code",
+   "va": "0x005009E0",
+   "len": 32,
+   "sha256": "6372e3f5cf02ff29e4c68644941e43c654d476fd31ea1e30837671f8a76be664",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RACE_ICON_GATE",
+   "kind": "code",
+   "va": "0x00532C20",
+   "len": 32,
+   "sha256": "93a007e0755deecac779841a5e4fae0b080128a77c592f2398f27cdd49edf861",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RECALC_ENGAGE",
+   "kind": "code",
+   "va": "0x00528980",
+   "len": 32,
+   "sha256": "7014478d1a6c1e42b3246429c6976565c732f96b46645db06784a906dc0d4599",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ENGAGE_UNCOLLECTED",
+   "kind": "code",
+   "va": "0x00514E10",
+   "len": 32,
+   "sha256": "0c9489ce16773ad230e118a2d729c7a4515b5567d81210ae7a110f9fe57f97c2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ON_OUTRUN_FINISH",
+   "kind": "code",
+   "va": "0x00541320",
+   "len": 32,
+   "sha256": "e654b1a98fa69783f638cc1a3a028136c3a88e5718887776d5cb20b06839a539",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_CAR_UNLOCK",
+   "kind": "code",
+   "va": "0x00500250",
+   "len": 32,
+   "sha256": "f9f501541b7fdb6710fc854b5669f91f0bce528ccd1d050beaf5530b46e2dd6f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_UNLOCK_RACE",
+   "kind": "code",
+   "va": "0x005023B0",
+   "len": 32,
+   "sha256": "f7abf0ddb6504ffd2e3155dd0beef4bfd2faea5f4b69406b412b68c2d93429be",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADD_REPUTATION",
+   "kind": "code",
+   "va": "0x00513430",
+   "len": 32,
+   "sha256": "29904487ed74a05be789a2dd90f922cf69b2a47d9c24c9efd907777dadca7746",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REPUTATION_AMOUNT",
+   "kind": "code",
+   "va": "0x00512B50",
+   "len": 32,
+   "sha256": "ec3e02f5a69eeb425d285cfeb4ff2b665325cad0229027fe5b62b486d17f5217",
+   "start": true
+  },
+  {
+   "name": "NFSU2_STR_DDAY_EVENT_B",
+   "kind": "string",
+   "va": "0x0079AFE0",
+   "len": 12,
+   "sha256": "017898eefd89bfbbbd6c44cda4edcd8ea7283b2252f281c2e9478515b23b69f2"
+  },
+  {
+   "name": "NFSU2_STR_DDAY_EVENT_A",
+   "kind": "string",
+   "va": "0x0079AFF0",
+   "len": 12,
+   "sha256": "1644b58f1e6080569a56d1c1a5f2d589eed19021d889a12ae41ac89ca8138102"
+  },
+  {
+   "name": "NFSU2_FN_SMS_SEND",
+   "kind": "code",
+   "va": "0x005295F0",
+   "len": 32,
+   "sha256": "878f2f6027f806dbfa38c4e02e3c08d93cffc034437dd42dec13e8837c9ada58",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMS_RECEIVED",
+   "kind": "code",
+   "va": "0x00514CB0",
+   "len": 32,
+   "sha256": "3876e278fc5224a11bc857fbc9d5c5abb25ede189504823a242e0f6cea57e7c5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_SMS_BY_HASH",
+   "kind": "code",
+   "va": "0x00501310",
+   "len": 32,
+   "sha256": "51f4d011d0bc910adcd733a23310562b74dba24ee488309bf08f6ba01314ebf9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STORE_SMS_DATAS",
+   "kind": "code",
+   "va": "0x005012F0",
+   "len": 28,
+   "sha256": "70564d79da310067b1b0eeff7f2f97a66338d243d1666cc75aeb477d9f16146f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMS_SEND_FMT",
+   "kind": "code",
+   "va": "0x00529670",
+   "len": 32,
+   "sha256": "5d8fff363eb90eb39187fc594de19a613f222ff59508b06b33cd1fb2e2b5953f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMS_GET_SUBJECT",
+   "kind": "code",
+   "va": "0x005149C0",
+   "len": 32,
+   "sha256": "c32a57950caf759a7c23f55c9d7775482c02161f52fc79058bd9b79c2e005e80",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMS_GET_BODY",
+   "kind": "code",
+   "va": "0x00514B00",
+   "len": 32,
+   "sha256": "5fefac208db99292e788507fb45170cc97fccb3fc94cf8675bcc5e79c43c997c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_LABEL_STRING_ERROR",
+   "kind": "hash",
+   "value": "0xC01A6F63",
+   "source": "DEFAULT_STRING_ERROR"
+  },
+  {
+   "name": "NFSU2_FN_SMS_WRITE_SAVE",
+   "kind": "code",
+   "va": "0x005014F0",
+   "len": 32,
+   "sha256": "195ecae500db5f08f5fab678de6e71b39c5336ff3bec357007d821ef13c7aca4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMS_READ_SAVE",
+   "kind": "code",
+   "va": "0x00514E80",
+   "len": 32,
+   "sha256": "02024e93bf5b974958bf9d94a66b53810c5a2734aeb532d8d9061f2ef6e75342",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_SET_TIMESCALE",
+   "kind": "code",
+   "va": "0x005EA280",
+   "len": 32,
+   "sha256": "321aab6bc09ed3d3295a1fec3c777e936223f1e9df284f403f51d885f2b89e25",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_SCALED_DT",
+   "kind": "code",
+   "va": "0x005EA360",
+   "len": 32,
+   "sha256": "b6f694b1dd01db89edcb51e525a98e57f14d1e62b7c4ccbd4d35fe6ecc2c76ba",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_SIM_BLOCKED",
+   "kind": "code",
+   "va": "0x005EA320",
+   "len": 32,
+   "sha256": "773cf3d53f735f8204ccf670d35572a08708ce3a737f88649232bf0c65f0c325",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLD_RESET_CLOCK",
+   "kind": "code",
+   "va": "0x005FFE70",
+   "len": 32,
+   "sha256": "d294f84d6cef2deea9fa97a0abf2318c78b140d1897f2d218bca899493a90ff3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_TIMESCALE_SLOW",
+   "kind": "data",
+   "va": "0x007A5500",
+   "len": 16,
+   "sha256": "ea380f237a29e7dd086aa3d6ce92f88ae2642e80810177dd746054fbe730b3f6"
+  },
+  {
+   "name": "NFSU2_TIMESCALE_FAST",
+   "kind": "data",
+   "va": "0x007A5508",
+   "len": 16,
+   "sha256": "37a67a75b9ac566fab8c26ec615c3461ae8590774ba7c45138915aaccf8352b8"
+  },
+  {
+   "name": "NFSU2_TIMESCALE_DUR_8S",
+   "kind": "data",
+   "va": "0x007A54F8",
+   "len": 16,
+   "sha256": "ed09d19b633786499b94b2d51362cec83a57db0b4d1987a467037e5ff81b358c"
+  },
+  {
+   "name": "NFSU2_TIMESCALE_DUR_2S",
+   "kind": "data",
+   "va": "0x007A54FC",
+   "len": 16,
+   "sha256": "8a081e9395ca1f7ca832444bbb740d75d0c4a0cb1444f0d0807aaeaf50532516"
+  },
+  {
+   "name": "NFSU2_TIMESCALE_DUR_4S",
+   "kind": "data",
+   "va": "0x007A5504",
+   "len": 16,
+   "sha256": "450f95cdf5afdd51833cc4a33922ef43735e98beadf4682cdeadcbab7429dde6"
+  },
+  {
+   "name": "NFSU2_FN_PHYS_CREATE_POOLS",
+   "kind": "code",
+   "va": "0x00598F10",
+   "len": 32,
+   "sha256": "45e482a132492a5a9b5116221064676d6d90d7f17f589e076d58f9e4191902a0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_PART_AT_SLOT",
+   "kind": "code",
+   "va": "0x006102F0",
+   "len": 14,
+   "sha256": "d71345016da6841a47ece02fa387884cc8a7c747b282ce52165b0662abf8b059",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARPART_LOAD",
+   "kind": "code",
+   "va": "0x00636BE0",
+   "len": 32,
+   "sha256": "189766fe31d34450ea513e15bdd7de3ee742ec49fa51e234b5efc33de20b75b7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARPART_UNLOAD",
+   "kind": "code",
+   "va": "0x0061B460",
+   "len": 32,
+   "sha256": "8e95f05bc38c12809b5e9f0bc807b76074a749eeb87fc8a734e28b4c5f50c97e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARPART_FIND",
+   "kind": "code",
+   "va": "0x0061BA80",
+   "len": 32,
+   "sha256": "5d398f11e319d743aca107d02f465c83669c6cac26301106fdfa559badfb4d09",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REGION_MSG_UPDATE",
+   "kind": "code",
+   "va": "0x004A9E70",
+   "len": 32,
+   "sha256": "ddc9dd9646f501bb9902d50df0b183f2da8644b7b914bf8e6c964f34bfeae4ba",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NBH_NAME_FOR_HASH",
+   "kind": "code",
+   "va": "0x005D3DE0",
+   "len": 32,
+   "sha256": "bf441c4db06dda9c0fcc0a720318ffca048f9e45f8a13e4048af8b8d4ad00b41",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TELEPORT_PLAYER",
+   "kind": "code",
+   "va": "0x00600EE2",
+   "len": 32,
+   "sha256": "21211646976810b862a15fa52eb167e9b4d295cb8e31eb6e362df28c53149823",
+   "start": false
+  },
+  {
+   "name": "NFSU2_FN_GF_SET_PENDING",
+   "kind": "code",
+   "va": "0x00577A80",
+   "len": 32,
+   "sha256": "e43fd6bb8f1f3538d3ea3f6355ff370c83fa52f36adcff6244016781c1bdf4d1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_ARM_UNLOAD_FE",
+   "kind": "code",
+   "va": "0x00578320",
+   "len": 32,
+   "sha256": "cbd1232584e6cf2be588eef9215d42b185144ea1539fc3416eb184379651cb22",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_ARM_UNLOAD_TRK",
+   "kind": "code",
+   "va": "0x005819C0",
+   "len": 32,
+   "sha256": "c2b25129ab3bb7dcf38977e64da7fee37713b146543bc219575095ef2198094b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_ARM_LOAD_REGION",
+   "kind": "code",
+   "va": "0x00581020",
+   "len": 32,
+   "sha256": "ada386616947c033077ad362c1d0a853698527e0274db559d790eff426e6d790",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_ARM_SWITCH_TRK",
+   "kind": "code",
+   "va": "0x005819F0",
+   "len": 32,
+   "sha256": "ea60b9a6b3582aa168c322469d9d7b3673c913bcc27686561a3bba2d43709baf",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_ENTER_REGION",
+   "kind": "code",
+   "va": "0x0057F210",
+   "len": 32,
+   "sha256": "312ee86ccc1369b4747ffa71b379bcb97365e99ec653b85924c608de0a5b2075",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REGION_LOADER",
+   "kind": "code",
+   "va": "0x0057DC60",
+   "len": 32,
+   "sha256": "34aba22a6ef1c5e9a15153bb7b699330d316da6453f5fb412e7eae28c08253f2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRACK_LOADER",
+   "kind": "code",
+   "va": "0x0057F2D0",
+   "len": 32,
+   "sha256": "8fce737a80580de9ce190ec385f85e1230f275fb164f26e5f9a8c641b46b8670",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_ENTER_TRACK",
+   "kind": "code",
+   "va": "0x00581580",
+   "len": 32,
+   "sha256": "16e0e78c2deb4a1a34cb70ae1715f7b64a3ecdfbae91a7705500695a83bbcb08",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_UNLOAD_TRACK",
+   "kind": "code",
+   "va": "0x005815C0",
+   "len": 32,
+   "sha256": "0982156337bfac7047fa2c4a7371ef177adcefc9b45ca58b3feaab4ebe7ba746",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GF_UNLOAD_REGION",
+   "kind": "code",
+   "va": "0x00580EF0",
+   "len": 32,
+   "sha256": "311daed1cfbbfa0552eefeb28a4c05df17ea9d91dc3ce7f2e6027b3123448434",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_SWITCH_UNLOAD",
+   "kind": "code",
+   "va": "0x005818EE",
+   "len": 32,
+   "sha256": "d76483aeac57ab8cc2b5fbe68810348c4cf89e948a6f54c5b7f1d82b27504fda"
+  },
+  {
+   "name": "NFSU2_SITE_SWITCH_NAMECMP",
+   "kind": "code",
+   "va": "0x0058194A",
+   "len": 32,
+   "sha256": "8030ef0cb64b6415309cb7871b170fecf6f22a8de2f00676a9dcb4889104172f"
+  },
+  {
+   "name": "NFSU2_SITE_FREEROAM_TEST",
+   "kind": "code",
+   "va": "0x0057F3F8",
+   "len": 32,
+   "sha256": "cbb5da741de04b3f625536887d02dff497fe87f2ff065bc770f7d843c6a41284"
+  },
+  {
+   "name": "NFSU2_FN_ARM_ONESHOT",
+   "kind": "code",
+   "va": "0x00571070",
+   "len": 20,
+   "sha256": "de39dbe6025d9d4519f72b65465e14443ef903e6aa00a8f0eac74c3708799494",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SERVICE_ONESHOT",
+   "kind": "code",
+   "va": "0x0057EF60",
+   "len": 32,
+   "sha256": "76b63c01c0465561935eb34b6769e5e5b23a43230164cd383a777618e7cb4140",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RC_CTOR",
+   "kind": "code",
+   "va": "0x00601070",
+   "len": 32,
+   "sha256": "8be203c55d8db381e4d686a74e431a5bd280b47a841d454a2f8bde0216664194",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RC_ON_TRACK_LOADED",
+   "kind": "code",
+   "va": "0x0060A680",
+   "len": 32,
+   "sha256": "49d2ff12a4a4fb57825970f5af8abe7f83574a76b1d69b257e14e6db3cf172dc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RC_POST_SYNC",
+   "kind": "code",
+   "va": "0x00601020",
+   "len": 32,
+   "sha256": "56c2470b833e5745ff80a39bbeb7d77ffda46bcd7e58e24d59b30ce3e97eb1bd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RC_POST_DEFERRED",
+   "kind": "code",
+   "va": "0x005F41E0",
+   "len": 32,
+   "sha256": "079f7e913bb41ff58763d4dc3abe140791226ae6d9154c7d1d25ddcf9bebea5c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RC_DRAIN",
+   "kind": "code",
+   "va": "0x00600FA0",
+   "len": 32,
+   "sha256": "095fd624ba231fa61cdbe65599681b83b15e9da74eab57acb9e06bd2a3b79391",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GPS_PROJECT",
+   "kind": "code",
+   "va": "0x005010C0",
+   "len": 29,
+   "sha256": "bd4b387195393e5f1e6a654d06b1f7cf9ee258040aa1dfbb6bf5d9848c8d6fb5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GPS_CLEAR",
+   "kind": "code",
+   "va": "0x005010E0",
+   "len": 32,
+   "sha256": "affa3ccff44fc37a8ebd77d8fb5124eef3a1fa8da5f25f769f044c9e566d855a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GPS_GETSTATE",
+   "kind": "code",
+   "va": "0x00501100",
+   "len": 32,
+   "sha256": "53aa9a6ac95d7d10ab3a655b95376eed95958980ab1cf26d4eaa672c38aa9676",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GPS_ISDEST",
+   "kind": "code",
+   "va": "0x00529410",
+   "len": 32,
+   "sha256": "e198d0ae5b13ce800d9cae3e85feca647005bf172c8bf9d3e556375da9fc6341",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GPS_SETDEST",
+   "kind": "code",
+   "va": "0x00529480",
+   "len": 32,
+   "sha256": "872c8be668b83b1cb2b6396d194586dc108ea7239a52cbf100da142509f5c004",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GPS_SET_FOR_RACE",
+   "kind": "code",
+   "va": "0x00532D80",
+   "len": 32,
+   "sha256": "09a6171a2f5de7fe314db03282a3ebda92de7dc27da9124925936ec0cfeef6d8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_ENGAGE_MARKER",
+   "kind": "code",
+   "va": "0x004FFC50",
+   "len": 32,
+   "sha256": "cea4263b1d2c1d8121e47601a6859e8e7978f2bdf7be3047b0e5392480ee8396",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_MARKER_WALK",
+   "kind": "code",
+   "va": "0x005001E0",
+   "len": 32,
+   "sha256": "4fbb59cdddc7dd484ec6ad2e32b6cc4bfacdc0ff4bacc0b2649a4f312588e9a0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_TRACKNAME_L4RG",
+   "kind": "code",
+   "va": "0x0057A5F6",
+   "len": 32,
+   "sha256": "a3c0ea29f183a7c390b113af31c01a67fd7442eb69edf3899471c3348ab8dc21"
+  },
+  {
+   "name": "NFSU2_FN_REGISTER_HANDLER",
+   "kind": "code",
+   "va": "0x0043C0B0",
+   "len": 32,
+   "sha256": "fb80206cd9051a52d916ecff173003ffeba27bb1583971f9f230f9105312a464",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_HANDLER",
+   "kind": "code",
+   "va": "0x0043C100",
+   "len": 32,
+   "sha256": "16ba34092be4a3aecd945cabd19700681023cb7e610d7b0f9fc71775064fe16a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_BINSECTION",
+   "kind": "code",
+   "va": "0x00570D70",
+   "len": 32,
+   "sha256": "02ba3d5210b94c1fc21d29bf288f5da945d9cfe93367c8cf3f6a00c4041eadd3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_BINSECTION",
+   "kind": "code",
+   "va": "0x00577B10",
+   "len": 32,
+   "sha256": "208f3bedecdc28e4a6cf3a39075ccefed17167034da015725f914638ee7f66c3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WALK_CHUNKS",
+   "kind": "code",
+   "va": "0x00577AB0",
+   "len": 32,
+   "sha256": "84f343a44de0e97e18415e06aa53a72c93db2c3b814d0197017542e99709f32b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_COLL_SECTION",
+   "kind": "code",
+   "va": "0x005E81C0",
+   "len": 16,
+   "sha256": "c65e272143632bf9c1d52d90c3f725f4a156612ad100d8f95036f4df0739dae9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_COLL_SECTION",
+   "kind": "code",
+   "va": "0x005E8660",
+   "len": 16,
+   "sha256": "013bf3328bf52a8ea412be3d6352a316a0f8c59bc9f7786ea315eaabfc1a7287",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_BARRIER_GROUPS",
+   "kind": "code",
+   "va": "0x005DB2E0",
+   "len": 32,
+   "sha256": "c0c334df36fe8ddccf415bdee5efce1212dece1826dece6f6ddec590d883c20f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STREAM_COMMIT",
+   "kind": "code",
+   "va": "0x005DAA40",
+   "len": 32,
+   "sha256": "abb83d3742b3adf93550a2aeff3d0455a21011c9bb24cc792f945825e976c971",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STREAM_RELEASE",
+   "kind": "code",
+   "va": "0x005DF0B0",
+   "len": 32,
+   "sha256": "35aa3a30cd069bc16655a15d5bb3e86cd44da680406112781904386aa1132872",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_COLL_POST_LOAD",
+   "kind": "code",
+   "va": "0x005E6980",
+   "len": 32,
+   "sha256": "2c965fd14e5ec99bdef16ed48377be7220001dadb9920c56f077afe37a31a873",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROFILE_CLEAR",
+   "kind": "code",
+   "va": "0x005346F0",
+   "len": 32,
+   "sha256": "9d85da940500440ebdb9ad9192565d9255060c29798cdc64979352a5f321c134",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ICON_VISIBLE",
+   "kind": "code",
+   "va": "0x00533110",
+   "len": 32,
+   "sha256": "a968b1d6968a30bc73b7f485d42e99db370b08ba297b5a0569bc0aa3c40757c1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MAP_ENTRY_LIST",
+   "kind": "code",
+   "va": "0x00500EE0",
+   "len": 32,
+   "sha256": "b3e51f9f4e206fe0d156f959f9f1c9a0ab135a51a39e45f2c770f3980ef67e57",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MINIMAP_BUILD",
+   "kind": "code",
+   "va": "0x004EC950",
+   "len": 32,
+   "sha256": "40252b63cd60073990462cbb6c3bd5ab2a239732716ee59fce04768eab8ee1c9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RACE_CATEGORY",
+   "kind": "code",
+   "va": "0x005002E0",
+   "len": 32,
+   "sha256": "1e490fcc97d98e01daaf32509564fa0ed2633bbbe016c50da04a9571286d10c3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOP_CATEGORY",
+   "kind": "code",
+   "va": "0x00500340",
+   "len": 32,
+   "sha256": "92d76f185f3ce14124ee4ec6483eb19835ad5c102dab3be000c47124034c470d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MAPENTRY_CATEGORY",
+   "kind": "code",
+   "va": "0x00500DE0",
+   "len": 32,
+   "sha256": "d55da08169d2b0ff4a62119256d9f1ecb5ca43d5b3f8a587527809206288c660",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CATEGORY_TO_SPRITE",
+   "kind": "code",
+   "va": "0x004965F0",
+   "len": 32,
+   "sha256": "4584ad589c7803888ecdf2ab31d1ad0eace39c208a2190c69266d371d9ca64b1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADD_OFFERED",
+   "kind": "code",
+   "va": "0x005007A0",
+   "len": 32,
+   "sha256": "1e1a4011a6771cd9a92eee7a83f41940a8d9a8938f6ad87605d03e69b521fae1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MINIMAP_ICON_ADD",
+   "kind": "code",
+   "va": "0x004EC8C0",
+   "len": 32,
+   "sha256": "399a3f61f4aaf47e304039c87d5ee304723b6ea6e7c6cbcc53399c86c7e8bf69",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ICON_RECORD_UPD",
+   "kind": "code",
+   "va": "0x004AC460",
+   "len": 32,
+   "sha256": "66612a2f150610737a31ca7ab9f08e710dfab354339def4d0cfb359ad4c38c2b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WORLDMAP_ICON_UPD",
+   "kind": "code",
+   "va": "0x00496A40",
+   "len": 32,
+   "sha256": "9075cdde79085a25fd9343454b6268a3b5a07ddc5dc20c600dd40f07ddb6627c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_ARENA_SIZE_KB",
+   "kind": "data",
+   "va": "0x0079DC54",
+   "len": 16,
+   "sha256": "dfec089577f8f60f3ec4e99cac49cdaec251ba88db6279eb7d75aa475bbb64ba"
+  },
+  {
+   "name": "NFSU2_STR_PLAYER_BARRIERS",
+   "kind": "string",
+   "va": "0x007A0780",
+   "len": 18,
+   "sha256": "0a50420b43c452f39f6df0286f70cf772874275ec1e527c70a824f1cd8a0a4a1"
+  },
+  {
+   "name": "NFSU2_STR_BARRIERS",
+   "kind": "string",
+   "va": "0x007A0794",
+   "len": 11,
+   "sha256": "f8dc435f5cb2606b320ac6c838deb08c48bde699d25405f3d72fc8b6e3d64d7b"
+  },
+  {
+   "name": "NFSU2_FN_DEBUG_BREAK",
+   "kind": "code",
+   "va": "0x0043BD50",
+   "len": 8,
+   "sha256": "d17c2c66b9f3e576c97453fe565ce48c8303e398daf40739d0371204778cc999",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_UNKNOWN_CHUNK_LOAD",
+   "kind": "code",
+   "va": "0x00577AD3",
+   "len": 32,
+   "sha256": "22935bdddbc5674a9203c21a5516e44bd4109d96be62db9fc869ece5758c59e1"
+  },
+  {
+   "name": "NFSU2_SITE_UNKNOWN_CHUNK_UNLOAD",
+   "kind": "code",
+   "va": "0x00577BFA",
+   "len": 32,
+   "sha256": "889e4883c987bf568a441a6473f25f8c23d9c024a17682cd1b7ae16d496d84fb"
+  },
+  {
+   "name": "NFSU2_FN_JDLZ_DECOMPRESS",
+   "kind": "code",
+   "va": "0x00573700",
+   "len": 32,
+   "sha256": "02be21e8932aa284591ea33b88a7331e0a929bf250b6e4f3a5af419cb9483257",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_COMPRESSED",
+   "kind": "code",
+   "va": "0x00574630",
+   "len": 32,
+   "sha256": "661b7472955bce26a452dce2b3cc5a04dac01298e697030f00b14f3a7c94aa9c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DECOMPRESS",
+   "kind": "code",
+   "va": "0x00574670",
+   "len": 32,
+   "sha256": "8b0ac683b554381c32652eed0f9156b25f4ba68364dfe913747a486a2c520ded",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RESSLOT_FINISH",
+   "kind": "code",
+   "va": "0x00577DE0",
+   "len": 32,
+   "sha256": "5ee42bc6acb0b5c36d5c3332f39d31b1217c342ff985d23e9b9efe0940e2e748",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_CHUNK_BUFFER",
+   "kind": "code",
+   "va": "0x00577C70",
+   "len": 32,
+   "sha256": "f63a2f103e2177e2b28f5be5453430dbbe3ddf3dc1b99ffec047e572dce3c6b4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_RESSLOT",
+   "kind": "code",
+   "va": "0x0057CEF0",
+   "len": 32,
+   "sha256": "45ed85c5ca03b27da7ad5afb7e6d827050dc6c71f690ea8f9d64234d1a53d0e0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TPK_PARSE",
+   "kind": "code",
+   "va": "0x00494380",
+   "len": 32,
+   "sha256": "7f68f96fda849cc5cb976a10cd4f867a4e4ee2ad1fc1a5a9cfaa972b82f560b2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TPK_FIXUP",
+   "kind": "code",
+   "va": "0x00494A50",
+   "len": 32,
+   "sha256": "1583548240ad2838eac2297043b98bd365b4b5233bb5830705eb57bb86a947be",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GEOMETRY_LOAD",
+   "kind": "code",
+   "va": "0x0048D910",
+   "len": 32,
+   "sha256": "6dddbc3e1e30ba846fae1ddb3b75ba80148642ff840b400795e6b6c9d83b2934",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TILE_ID_TO_SLOT",
+   "kind": "code",
+   "va": "0x005D3C10",
+   "len": 32,
+   "sha256": "fca72576b805ffe790d00e213722fdfa154d4f03b5adf9f8c69622154bda9921",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_PROP_DEFS",
+   "kind": "code",
+   "va": "0x005B0E30",
+   "len": 32,
+   "sha256": "2b615647f6ecb1f0ca9c7f071af8d0e192ab2bd816f3aaf6e4c82b43b876d3fd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_SHAPES",
+   "kind": "code",
+   "va": "0x005A1750",
+   "len": 32,
+   "sha256": "d663be7afe27a4cf29ee3565cc9a56cff5872c5bdb25bec5b241cc283a0dfcd9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_SHAPES",
+   "kind": "code",
+   "va": "0x005A1860",
+   "len": 32,
+   "sha256": "c3846a136b4d2dcaedced52457a7d52999a479932f0a8d3f5aa56b97980b3146",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FREE_SHAPE",
+   "kind": "code",
+   "va": "0x005A1920",
+   "len": 32,
+   "sha256": "74ebc41b52e26d4e23d9b8ccf71978a64195db16f28b7c2ef79ef3f1542f90ff",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_SHAPE",
+   "kind": "code",
+   "va": "0x005A18C0",
+   "len": 32,
+   "sha256": "fe7dfe2a852b657a370649e1047f932bb50582cd427421c1ceafa55773b6089a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHAPE_VERTEX",
+   "kind": "code",
+   "va": "0x005A1970",
+   "len": 32,
+   "sha256": "06c5c0bc420807f05fc28bb9800e9fe750a3a372a0279a766c4fa5def489c746",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHAPE_BOUNDS",
+   "kind": "code",
+   "va": "0x005A19F0",
+   "len": 32,
+   "sha256": "aa4a5bf14a69b4fc8d7514d4a753559439c77659d895cee7743337381b751b72",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHAPE_SUPPORT",
+   "kind": "code",
+   "va": "0x005AFBA0",
+   "len": 32,
+   "sha256": "95f74ec5097041d7271a900b209c64d3da9ac27e61f14ac4b65c06ac41e6ea7e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GJK_DISTANCE",
+   "kind": "code",
+   "va": "0x005B3390",
+   "len": 32,
+   "sha256": "416fa5eeb3bd660dde5a1e5412dbb5e7a69aa5021d5709868dcc807b60dd2da2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BODY_BOUNDS",
+   "kind": "code",
+   "va": "0x005AE520",
+   "len": 32,
+   "sha256": "21ca588479c468f53d1fb607afe9f90ec66e9773d6e8815d5c3cf2c5fee9d85a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROP_BODY_CTOR",
+   "kind": "code",
+   "va": "0x005B1540",
+   "len": 32,
+   "sha256": "836197a5b35fe61b6423d7f69998d41d389d34643e26e5427ce156d6df88cc33",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_BODY_CTOR",
+   "kind": "code",
+   "va": "0x005AEC20",
+   "len": 32,
+   "sha256": "a7393c67e4f01172ba042559c4aa1be1acce27c5c4a0dc4350b14f10fa9200f8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_KIT_SHAPE",
+   "kind": "code",
+   "va": "0x0061C320",
+   "len": 32,
+   "sha256": "0d3de54aebe49c4b3ef606e0e753d748f549ffaf0af8a63fbecaf3210d608ef9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_TYPE_SHAPE",
+   "kind": "code",
+   "va": "0x00610310",
+   "len": 32,
+   "sha256": "96ca520892a31e75adda6fb985e147135b30284fe6dedddf2f827abea98a88da",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WANTED_SECTIONS",
+   "kind": "code",
+   "va": "0x005E5110",
+   "len": 32,
+   "sha256": "ca94510c76cbe39cb0fb103f7d75f0b38bca66700fdeaaa56503adb42ecbb410",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_WANTED_SECTIONS",
+   "kind": "code",
+   "va": "0x005DACB0",
+   "len": 32,
+   "sha256": "619b5ba2fe17d1d178888639b48870b90cb7e756e87b72bd13edaedd79614321",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_POSMAPS",
+   "kind": "code",
+   "va": "0x0060B810",
+   "len": 32,
+   "sha256": "d4348065c44d4d9aaa1c3b6c9089fa4f041194003a2629ceb9cd6ec327f1346b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_POSMAPS",
+   "kind": "code",
+   "va": "0x0060BAC0",
+   "len": 32,
+   "sha256": "860db9b8ec5c780c9cec874928fd7602ea417b3feb9261c860b220de7655a1a5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSMAP_PARSE",
+   "kind": "code",
+   "va": "0x005FA3B0",
+   "len": 32,
+   "sha256": "ecc8cc430e7ea83747513ea5a924a9693b3205bfa7a570f31162deb6a5883161",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSMAP_SAMPLE",
+   "kind": "code",
+   "va": "0x005FA4E0",
+   "len": 32,
+   "sha256": "320f7ce99eb98fbf22bcc5b889318aa5ee365beb10c00ab7f8c63752b2e55bc0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSMAP_WALK8",
+   "kind": "code",
+   "va": "0x005F0930",
+   "len": 32,
+   "sha256": "8d84907c88f91fc5b3d0778e944ba8cd2e79965012fc362dcb8d159fb8847c86",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSMAP_WALK16",
+   "kind": "code",
+   "va": "0x005F0A30",
+   "len": 32,
+   "sha256": "8d84907c88f91fc5b3d0778e944ba8cd2e79965012fc362dcb8d159fb8847c86",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_CTOR",
+   "kind": "code",
+   "va": "0x0060B780",
+   "len": 32,
+   "sha256": "311e03b3baf0d739eb521839602d9ebadd0d383293a03273dddd089bb443d72d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_SMOOTH_CTOR",
+   "kind": "code",
+   "va": "0x0060B7E0",
+   "len": 32,
+   "sha256": "6da3055d7e7a94b0ca6b5ae347d5f3e298d33b45270201acb0840482d628bec0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_UPDATE",
+   "kind": "code",
+   "va": "0x005FA540",
+   "len": 32,
+   "sha256": "1dab10f9a2b15b1fcecc755d6cf597b6401cb878e1e8ef3cdba7363191108dcf",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_SMOOTH_UPDATE",
+   "kind": "code",
+   "va": "0x005FA660",
+   "len": 32,
+   "sha256": "abd6e3392db6e2c29dfd5544165074c57d6a0814b98a2f3e8fdb1d18fdb62e8a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_BLEND",
+   "kind": "code",
+   "va": "0x005FA570",
+   "len": 32,
+   "sha256": "53a54bed8a5ac195f4a853619ba41d6fbb5f7e5ce417b119f78f13021cfb2bae",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_SMOOTH_BIND",
+   "kind": "code",
+   "va": "0x005F0C10",
+   "len": 32,
+   "sha256": "f6972e1cdca150f1b26baceab30e1e49f3025b88ab2dae766082b982359ded9a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_FLOAT",
+   "kind": "code",
+   "va": "0x005F0B40",
+   "len": 32,
+   "sha256": "be10879b636938876bcafaa202b05ffed04d45394d89acaa64a493280613c585",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POSPARAM_INT",
+   "kind": "code",
+   "va": "0x005F0B80",
+   "len": 32,
+   "sha256": "d4a07ed9a3537bf35f63a38ae02a9315eafcc458ebb72c322c0ea538fa7b8b8d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VIEW_SAMPLE_POS",
+   "kind": "code",
+   "va": "0x005F0C50",
+   "len": 32,
+   "sha256": "f20dfdc39c120c72891df09f1dc47057b34e33879e5a0a832a2c175c60cd341b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VT_POSPARAM",
+   "kind": "data",
+   "va": "0x007A6398",
+   "len": 16,
+   "sha256": "0c3dfe5a6f97fe362475debeb023f7f0fb9684131b94394e352a9df0535be332"
+  },
+  {
+   "name": "NFSU2_VT_POSPARAM_SMOOTH",
+   "kind": "data",
+   "va": "0x007A653C",
+   "len": 16,
+   "sha256": "92f6ea0280a74fd8b5285904de68c9a8f78dc3ca7a0a6015a604722724d7f015"
+  },
+  {
+   "name": "NFSU2_FN_AUDIO_POSMAPS",
+   "kind": "code",
+   "va": "0x0046B330",
+   "len": 32,
+   "sha256": "f22ce82725cc91d68fb2e532bf88a1213cfc89beb0bf0a68cbce9d60d6eed139",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_REVERB_POSMAP",
+   "kind": "code",
+   "va": "0x0047C6D0",
+   "len": 32,
+   "sha256": "8e790d2457df5c91d4080828066129f5da189057a0e37cce785a13d067d68cfe",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_RAIN_POSMAP",
+   "kind": "code",
+   "va": "0x0061E380",
+   "len": 32,
+   "sha256": "ef8a556feaafa08bc4f7f8523cc01f0405d3ae861994ead29247872c0a7c57eb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_WIND_POSMAP",
+   "kind": "code",
+   "va": "0x006136B0",
+   "len": 32,
+   "sha256": "1022e183041ddb866692a139b860de587374a23f0387991f2306b1e36ec4aca2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HORIZON_FOG_POSMAP",
+   "kind": "code",
+   "va": "0x005DB900",
+   "len": 32,
+   "sha256": "68259921dc4c056393accf51fe9e88472d7cfc5ee5abadad1177f8cc4cc68212",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TINT_POSMAPS",
+   "kind": "code",
+   "va": "0x005D77F0",
+   "len": 32,
+   "sha256": "f0f884228d19bf4db21df12cae0a441ed02e8f7e00c11c058d6cd54c671d49ea",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DAY_NIGHT_WEIGHT",
+   "kind": "code",
+   "va": "0x0060FA80",
+   "len": 22,
+   "sha256": "d8b8f5904a0514bb4e475fac236fa4440e2d90ae6009917aa5be6d0349be2ce9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FOG_POSMAPS",
+   "kind": "code",
+   "va": "0x00614300",
+   "len": 32,
+   "sha256": "2f8943d915541457061f83ea5f85bb5a927da0925d4e454a19a177a1bf739107",
+   "start": true
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_AMBIENCE",
+   "kind": "hash",
+   "value": "0x3B055833",
+   "source": "Ambience"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_REVERB",
+   "kind": "hash",
+   "value": "0x79B2E325",
+   "source": "Reverb"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_VOLUMES",
+   "kind": "hash",
+   "value": "0xFA9F8DAA",
+   "source": "Volumes"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_SUNRISE_TINT",
+   "kind": "hash",
+   "value": "0x2D6C6D87",
+   "source": "Sunrise Screen Tint"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_NIGHT_TINT",
+   "kind": "hash",
+   "value": "0xEFB65DB8",
+   "source": "Night Screen Tint"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_RAIN",
+   "kind": "hash",
+   "value": "0x001C8929",
+   "source": "Rain"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_WIND",
+   "kind": "hash",
+   "value": "0x001F69B1",
+   "source": "Wind"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_NORMAL_FOG",
+   "kind": "hash",
+   "value": "0x1DA6ACA4",
+   "source": "Normal Fog"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_NIGHT_FOG",
+   "kind": "hash",
+   "value": "0xAFF712DE",
+   "source": "Night Normal Fog"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_RAIN_FOG",
+   "kind": "hash",
+   "value": "0xD105AF5D",
+   "source": "Night Raining Fog"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_FOG_BLEND",
+   "kind": "hash",
+   "value": "0x54F62E8B",
+   "source": "Fog Blend Distance"
+  },
+  {
+   "name": "NFSU2_HASH_POSMAP_HORIZON_FOG",
+   "kind": "hash",
+   "value": "0x990538AC",
+   "source": "Horizon Fog Visibility"
+  },
+  {
+   "name": "NFSU2_FN_TPK_STREAM_HEADER",
+   "kind": "code",
+   "va": "0x00494500",
+   "len": 32,
+   "sha256": "aa6ab891a9aa453f12ab696cc57a08445eca0b32b0e8cdd610ff6ff566985b9b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TPK_PACKED_LOADED",
+   "kind": "code",
+   "va": "0x00494C10",
+   "len": 32,
+   "sha256": "d066f109205a50511585b54d20785b0964489e3429288e1a626103523157f25a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STREAM_READ_ENTRY",
+   "kind": "code",
+   "va": "0x0048D100",
+   "len": 32,
+   "sha256": "0c69a41550224cc45f618a4328c65603a66af35a16dcd62a6bd71873991cad3a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STREAM_ENTRY_READ",
+   "kind": "code",
+   "va": "0x0048CF90",
+   "len": 32,
+   "sha256": "825be12d599e550eacb3a66725fd7dc2e95bab50cfc7048bfc45968826704442",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BSEARCH_U32",
+   "kind": "code",
+   "va": "0x00488BC0",
+   "len": 32,
+   "sha256": "97bd55870a32f1538da1259d4a5c9dfb66db196a0fcf6d6535f64b5dbcaefb1e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_LIGHT_PACKS",
+   "kind": "code",
+   "va": "0x0048E070",
+   "len": 32,
+   "sha256": "bf8f93828b3110530b997f39fd5c57b4bc266b6a55c7b683e666a09759726a9b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_POINT_PACK",
+   "kind": "code",
+   "va": "0x005DBF60",
+   "len": 32,
+   "sha256": "094c28961167a7c3904655e5bf202df700834fc9583f95034a5fd44aa1e9759b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_SCENERY",
+   "kind": "code",
+   "va": "0x005DF8A0",
+   "len": 32,
+   "sha256": "b50ad2149a0dea9ecf04e8e603cc651c16c57676c75ab4fac9eae9d8b0ece32f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_SOLID_LIST",
+   "kind": "code",
+   "va": "0x00494060",
+   "len": 32,
+   "sha256": "64d958ebc408ca2c29e2937d8366e5f985709a66fa90016669986643e6467b3c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_SOLID",
+   "kind": "code",
+   "va": "0x00493BB0",
+   "len": 32,
+   "sha256": "9a782b963f7c7fcd8ae87f6af684e1ec83774ac8e351874cc17692ba9c326fe1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_MESH",
+   "kind": "code",
+   "va": "0x005CC280",
+   "len": 32,
+   "sha256": "2accb6016f60926ebe1d8919852b98b1d557253f887de3d62e4ed2b15bf4e15a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SOLID_FILE_LOADED",
+   "kind": "code",
+   "va": "0x0048DA00",
+   "len": 32,
+   "sha256": "cc6f53bedb79e9557c202c06b6d5b1f4d2dae18fc8da4b18583b5d0c680dfa4d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEAM_NORMALS_CAR",
+   "kind": "code",
+   "va": "0x00488F10",
+   "len": 32,
+   "sha256": "fb74d58cd207d348f129c78a0964b6b72bcb7dce6ba62480ff4cbe371437d303",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEAM_NORMALS_MERGE",
+   "kind": "code",
+   "va": "0x00489200",
+   "len": 32,
+   "sha256": "1d646e695024fdd88b6812acec4369e00f4d7bd0696756f1eb2d4622190fab3a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEAM_NORMALS_APPLY",
+   "kind": "code",
+   "va": "0x00488FF0",
+   "len": 32,
+   "sha256": "a5ead8211d5cbc1887019fbff3fad8bd5514999cea1fb2631e923fa0f7627133",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEAM_NORMAL_SINK",
+   "kind": "code",
+   "va": "0x0050D290",
+   "len": 8,
+   "sha256": "f43658dfdc1a7ce6fbe691ef5fd5d44a8f363e0df0da4fd9a12f3bb357f306ed",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CARRENDERINFO_CTOR",
+   "kind": "code",
+   "va": "0x00638190",
+   "len": 32,
+   "sha256": "1d4f2b00f2e198e164c7941fc927cd031bfebd871ec4ab3a65afdf71b7055213",
+   "start": true
+  },
+  {
+   "name": "NFSU2_HASH_TRIGGER_LAMPPOST",
+   "kind": "hash",
+   "value": "0xF40A48EF",
+   "source": "LAMPPOST"
+  },
+  {
+   "name": "NFSU2_HASH_TRIGGER_PILLAR",
+   "kind": "hash",
+   "value": "0x72F66B23",
+   "source": "PILLAR"
+  },
+  {
+   "name": "NFSU2_HASH_TRIGGER_TREE",
+   "kind": "hash",
+   "value": "0x001D5D4F",
+   "source": "TREE"
+  },
+  {
+   "name": "NFSU2_FN_TREE_QUERY",
+   "kind": "code",
+   "va": "0x005747E0",
+   "len": 32,
+   "sha256": "f8e7e6e7644f75fd049a749c07f4c2b99967584fbe18d5edd4836bff14461fe9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TREE_NODE_HOLDS",
+   "kind": "code",
+   "va": "0x005746E0",
+   "len": 32,
+   "sha256": "7d179ef4468bb7776799de4e2c82e6b9e3c85d004a1b3336751eec8cd30931b2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TREE_DESCEND",
+   "kind": "code",
+   "va": "0x00574730",
+   "len": 32,
+   "sha256": "c2ac79229a57391a6a54a8890329ed0328604240f2d1cf35de63a47b704feb0d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LIGHTS_NEAR",
+   "kind": "code",
+   "va": "0x0048E3D0",
+   "len": 32,
+   "sha256": "33ec5524f0cc21fef0924532ced711f8ccdc109b798f1863162d2de8f3a8dd2b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LIGHT_CONTRIB",
+   "kind": "code",
+   "va": "0x004893A0",
+   "len": 32,
+   "sha256": "86eae7b0d52e12f44327ec9226b562476e9f3f5bfbc3d11accfca17913073348",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRIGGERS_AT",
+   "kind": "code",
+   "va": "0x005E03B0",
+   "len": 32,
+   "sha256": "c71dea7b1dd499628eabf146bf958a1ac83b5f07bc93523b081f0d9938edde34",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_TRIGGERS",
+   "kind": "code",
+   "va": "0x005F5580",
+   "len": 32,
+   "sha256": "553f415df29b8b5dfe0abb6dc4a286d8fe22a421354fbb95d43657da9a2140df",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_AUDIO_FOR",
+   "kind": "code",
+   "va": "0x004690E0",
+   "len": 32,
+   "sha256": "e2ae4096b5d5510e328178accc5c78bd817463e4705ea00dd088ffce932a2ab6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_PROPS",
+   "kind": "code",
+   "va": "0x005A8BD0",
+   "len": 32,
+   "sha256": "2befd459aa401be7bb968ae279d82ce423fd990ea749ec949e08f9edb5e1a7d9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PROPS_ACTIVATE",
+   "kind": "code",
+   "va": "0x005B0C30",
+   "len": 32,
+   "sha256": "6bfd2e030ce4f5f7ac10eafe203f989c270e7e385cf5d40a0fbbd42743b9333a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VIRGIN_SMOKEABLE_CTOR",
+   "kind": "code",
+   "va": "0x005AD8F0",
+   "len": 32,
+   "sha256": "ad9c4968478d3d713425a3d266f7a162442a033daac4080b7489ad01c58cd5e2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMOKEABLE_WAKE",
+   "kind": "code",
+   "va": "0x005B1390",
+   "len": 32,
+   "sha256": "2a2da6fb28ff58309f314c598a124571dbd365ceb359f9946e8a46096b5031e4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMOKEABLE_CTOR",
+   "kind": "code",
+   "va": "0x005B3240",
+   "len": 32,
+   "sha256": "a75aa66aa73fcb5bd2e3f124a0e06b4f49561b5fffbc100c3c4e809ac3ad8c11",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMOKEABLE_NUMBER",
+   "kind": "code",
+   "va": "0x005A8B70",
+   "len": 32,
+   "sha256": "1d3b91e105f32e79586f1b86def3fab3860b370498f606111c9e2db646928ddd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SMOKEABLES_RESET",
+   "kind": "code",
+   "va": "0x005B4220",
+   "len": 32,
+   "sha256": "ca95410a09613be5e2c6d403cdbfbf8e50aa6179bb8e8e6c776211c99ffa56d9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_JUNCTION_EDGE_DISTANCE",
+   "kind": "code",
+   "va": "0x00410800",
+   "len": 32,
+   "sha256": "1074a7367187611909098f44d2e98d781b4fca5cc12da1e2e223a1413a3e1736",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_JUNCTION_OTHER_POINT",
+   "kind": "code",
+   "va": "0x00410AE0",
+   "len": 32,
+   "sha256": "cd4a1187ab46bb7331aa70ed83139827b7e57e6464ba548405e34c0f68740afe",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_JUNCTION_QUEUE",
+   "kind": "code",
+   "va": "0x00408FB0",
+   "len": 32,
+   "sha256": "3796b175b4d818b78ce98f348e878515dc06af13b406fdd90e851fd212c8df73",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_JUNCTION_UPDATE",
+   "kind": "code",
+   "va": "0x00409110",
+   "len": 32,
+   "sha256": "544eb03b1624bbdca90e3069ff1832aad35e7df03d78290da1d8db661111344e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AI_FORK",
+   "kind": "code",
+   "va": "0x00418620",
+   "len": 32,
+   "sha256": "78d390da5f958ab20b3424da119ddffba624c1c785d4d3e62227e7269941c248",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_ROAD_GRAPH",
+   "kind": "code",
+   "va": "0x005DEB80",
+   "len": 32,
+   "sha256": "c535a85c7842397af3085ef6c93dd62b2d804827eab8beda0c5d57be7509cbc1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ROAD_TABLE",
+   "kind": "code",
+   "va": "0x005DE1C0",
+   "len": 32,
+   "sha256": "770bc4d6fbb11e41bc6281ec3dbbc2ee456629feb761a19fb27fa8a8e991d32a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GRAPH_RACE_AREA",
+   "kind": "code",
+   "va": "0x005E41A0",
+   "len": 32,
+   "sha256": "06e2067616f478aa26cdd2729b4c18d64dac809777972f9f61c5c3a8380f9a61",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ROAD_RACE_DIST",
+   "kind": "code",
+   "va": "0x005DD7E0",
+   "len": 32,
+   "sha256": "7e1e634bb7dd0475f50ae95b706b565c9f0cdedc4aef2317db4d7d46ca72fa9c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEGMENT_ADMITS",
+   "kind": "code",
+   "va": "0x005D4F60",
+   "len": 32,
+   "sha256": "a5bc381a441ee9af5a7a8da796b47465cdd96243e8e3499084a137d3ef6df6b5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEGMENT_SPLINE",
+   "kind": "code",
+   "va": "0x005D5090",
+   "len": 32,
+   "sha256": "35b599d0daac9eddd8e81e8f21ade5d2625f20c12f20343b6302b721af34021c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEGMENT_LAY_DISTANCE",
+   "kind": "code",
+   "va": "0x005D52C0",
+   "len": 32,
+   "sha256": "88301928f0f0449c17941aab5fbdfee23ce59668df9a23bde5e4384b8f069741",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ROUTE_LAY_SEGMENTS",
+   "kind": "code",
+   "va": "0x005E48B0",
+   "len": 32,
+   "sha256": "517993f1858187a77cfe71c59beb1c8be9c03c6732ada90e7b783c777fd1d7f4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PATHS_READ",
+   "kind": "code",
+   "va": "0x005D9A90",
+   "len": 32,
+   "sha256": "817a848297ac2e5e3cdaccda4cb5be5e85d1fa081ea5543ec1108b7961c066ee",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PATHS_INIT",
+   "kind": "code",
+   "va": "0x005D5630",
+   "len": 32,
+   "sha256": "ce43c046b91895d94584a66b59f9cf939f80822fbaa05d46ac78e652f8e242d5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_MAPSCREEN_VTABLE",
+   "kind": "data",
+   "va": "0x00797F20",
+   "len": 16,
+   "sha256": "0f0d45826cfce1bfbfa5f16c6f2a79fe22d75fadc80d0fd42e4d6da456b25ecc"
+  },
+  {
+   "name": "NFSU2_FN_FNGOBJECT_CLONE_STUB",
+   "kind": "code",
+   "va": "0x0040D080",
+   "len": 8,
+   "sha256": "515115f8e3d6040ae542def5883358e8c5264d3a2bad3972bf9451d7191d3e15",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FEOBJECT_CLONE",
+   "kind": "code",
+   "va": "0x005545D0",
+   "len": 32,
+   "sha256": "c1760ea081dd4cb4fe7ea67045792981fa3dad9de0887fe1ebfb934f46c530a0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VTABLE_FEOBJECT_A",
+   "kind": "data",
+   "va": "0x0079B8E0",
+   "len": 16,
+   "sha256": "ea1f7653f1348348927719ed3805b74586990189b8807a04d236aa2d4a0d73a3"
+  },
+  {
+   "name": "NFSU2_VTABLE_FEOBJECT_B",
+   "kind": "data",
+   "va": "0x0079BAE4",
+   "len": 16,
+   "sha256": "baf1473eb869b56379ad02f82402b03a42782126600fa5a816cd5c5e12130f99"
+  },
+  {
+   "name": "NFSU2_FN_RETURN0_POP5",
+   "kind": "code",
+   "va": "0x00570A70",
+   "len": 8,
+   "sha256": "885eb46200fd5e40bc32fef408172c6859c3ab27f1d1783ef666b221b075dc31",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_FNGOBJECT",
+   "kind": "code",
+   "va": "0x0050B790",
+   "len": 32,
+   "sha256": "a94b748e30e3890e84b5300bf669449b12e667b068c06e8b371e51d533b548fe",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_FNGDATA",
+   "kind": "code",
+   "va": "0x0050B840",
+   "len": 32,
+   "sha256": "5ead726e652dd022d22677c58adf032677411ce4ae4230a011cfb19f4a318415",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_FNG_INIT_HANDLER",
+   "kind": "code",
+   "va": "0x0050B8E0",
+   "len": 32,
+   "sha256": "00839e290582ee00d5f643d8ccf68ad0c7f5462672c377a545f5fd793f96a8a6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STRCMP_NOCASE",
+   "kind": "code",
+   "va": "0x0043DCC0",
+   "len": 32,
+   "sha256": "3e9688f4f9c0046c60c7a4cba55c656fe5dca1ec42a713f68bb1ba9d0043e437",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_FNGREG_BASE_A",
+   "kind": "code",
+   "va": "0x0050B79C",
+   "len": 32,
+   "sha256": "07277f58817ecd695097607b8b290306626d066bc8a0605ab1d8f13b844d8ca2"
+  },
+  {
+   "name": "NFSU2_SITE_FNGREG_END_A",
+   "kind": "code",
+   "va": "0x0050B7D8",
+   "len": 32,
+   "sha256": "332bc0c3803d2456e60b1742c8fdef2cd67a2411812275521cac4949dc5ed575"
+  },
+  {
+   "name": "NFSU2_SITE_FNGREG_BASE_B",
+   "kind": "code",
+   "va": "0x0050B8EB",
+   "len": 32,
+   "sha256": "93e4c044c2375386322339f1f059221fbf48323c82086a0625ac7982b4ec6c25"
+  },
+  {
+   "name": "NFSU2_SITE_FNGREG_END_B",
+   "kind": "code",
+   "va": "0x0050B906",
+   "len": 12,
+   "sha256": "668fec3d97a24ed8f4fdb03bd7741d0e196364c27549769d4fc5d9ff56623c05"
+  },
+  {
+   "name": "NFSU2_SITE_FNGREG_NULL_CHECK",
+   "kind": "code",
+   "va": "0x0050B7CF",
+   "len": 32,
+   "sha256": "ab8c1ea05e5e08ae5cba96724be2ec43cb5099fbe8a7b0b2c341d958f59cc0fc"
+  },
+  {
+   "name": "NFSU2_FN_FE_FIND_PACKAGE",
+   "kind": "code",
+   "va": "0x0051BD10",
+   "len": 26,
+   "sha256": "dfbed84c164ce72e7ce88fe868b5e9f78e28c980e420eb18f16f0d7f19b90d8a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_PACKAGE_TO_TOP",
+   "kind": "code",
+   "va": "0x0051BB70",
+   "len": 32,
+   "sha256": "2567d5fbff38f3919e932e74f9bab8dd2e9651f47dc5e711230f2ea21dd74bc2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ROWS_RECOLOR",
+   "kind": "code",
+   "va": "0x0051FD10",
+   "len": 32,
+   "sha256": "ae9f081b149ad0fcc8a63be9df6500878a05eff24fff5d3f17ef2bf7105b847d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ROWS_REPAINT",
+   "kind": "code",
+   "va": "0x0051FF40",
+   "len": 32,
+   "sha256": "5861d3c045536df27a768907cb5a43f1278b4a250a460089bb5a21d8b6b20adf",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VTABLE_UIDATA",
+   "kind": "data",
+   "va": "0x0079BCD8",
+   "len": 16,
+   "sha256": "5920bf60db0bd4330bb7674327687def72531fa22ad8faa06a822b208ae9c3ac"
+  },
+  {
+   "name": "NFSU2_VTABLE_FE_PACKAGE_LIST",
+   "kind": "data",
+   "va": "0x0079B910",
+   "len": 16,
+   "sha256": "6cb0879af073b73cd055f9b871423270858517dd55dd8861c540dc087568d245"
+  },
+  {
+   "name": "NFSU2_VTABLE_FEPACKAGE",
+   "kind": "data",
+   "va": "0x0079B15C",
+   "len": 16,
+   "sha256": "3ac48ba9ae9598808e5614031c44ce8f8ad79ae5440bcd890297fc75028a04b2"
+  },
+  {
+   "name": "NFSU2_VTABLE_BASEFNGOBJECT",
+   "kind": "data",
+   "va": "0x0079AC00",
+   "len": 16,
+   "sha256": "d6c9851fba7790022318a6006d740e5f4bc2e7b1cb67aaac2569fcfc3d5cbf20"
+  },
+  {
+   "name": "NFSU2_VTABLE_UIMESSAGE",
+   "kind": "data",
+   "va": "0x0079AB60",
+   "len": 16,
+   "sha256": "d010dd74a8004fcd016ad166d9bb47d63f2e55757046e635ea2fc1f923d021c4"
+  },
+  {
+   "name": "NFSU2_FN_UIDATA_CTOR",
+   "kind": "code",
+   "va": "0x005372E0",
+   "len": 32,
+   "sha256": "50107d013452dff29e2cedbd7d194dce9bd2a87866043e726edcf994714509ad",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADD_FNG",
+   "kind": "code",
+   "va": "0x00555D00",
+   "len": 32,
+   "sha256": "2f27f8afc28d3c820c17d515c7075093feb0ddff55e65970c86a791679586d74",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_FNG_BY_NAME",
+   "kind": "code",
+   "va": "0x00555E80",
+   "len": 32,
+   "sha256": "e1b38ba732f54c7aaf6fae112e1b3a8d4901abb009e76902682d73cefd7234b0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_FNG_OVER",
+   "kind": "code",
+   "va": "0x00555F10",
+   "len": 32,
+   "sha256": "39f29b11d580060938366648302cc31204fd57172ddde7ea6edaa663b7785708",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_FNG",
+   "kind": "code",
+   "va": "0x00537980",
+   "len": 32,
+   "sha256": "e6db1db1aba943b8d2c002a3662b835bbc9617ed4700165b37f68dde6f060b2e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UIDATA_SHOW_FNG",
+   "kind": "code",
+   "va": "0x005377A0",
+   "len": 32,
+   "sha256": "e2684a49ba7fae550685b359def6f659a905ced2e16f1389e4523f1f97c887dc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POP_PACKAGE",
+   "kind": "code",
+   "va": "0x00537580",
+   "len": 32,
+   "sha256": "5ecb0a6d57f29a06e0c3d5b86ce80be65e949d5bbb4b0bbd5d01efdec1cf0f8a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CLOSE_PACKAGE",
+   "kind": "code",
+   "va": "0x00537750",
+   "len": 32,
+   "sha256": "1112d3077a11a8ccc312df3bb8abfa2e261eb2ff1cb6750870c6a205190773cc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SWITCH_PACKAGES",
+   "kind": "code",
+   "va": "0x0051CBA0",
+   "len": 32,
+   "sha256": "a3560685d0105ba41f5d36734a5dde4734124226abdbadfaa0ec490b68cc4811",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NUKE_ALL_SCREENS",
+   "kind": "code",
+   "va": "0x00542390",
+   "len": 32,
+   "sha256": "50bab05333a5aec40be2a0ed8a0020a26abfe3ee2921d9d27af6c89541ec6371",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_TOP_PACKAGE",
+   "kind": "code",
+   "va": "0x0050C8E0",
+   "len": 20,
+   "sha256": "27c1b393266df6f4015c2daef4c5853414bd44874529fd878ca76cb067554242",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_TOP_PACKAGE",
+   "kind": "code",
+   "va": "0x0050CE30",
+   "len": 32,
+   "sha256": "09a5fac7e8a7e99e449ee577578f115a0571b9aeb17c04b2e6b2d50de5c41883",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_FNGINFO",
+   "kind": "code",
+   "va": "0x0052CEF0",
+   "len": 32,
+   "sha256": "8a779a0bdda06153c2caeff82467d410b0d729d0c3695dcdda15e4db94f538c1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_FNG_LOADED",
+   "kind": "code",
+   "va": "0x0052CF60",
+   "len": 32,
+   "sha256": "36c4749a25a1ac46571e2160d3c062cc8a3c926c9aafcd3b5e02b7d1c8f7ff69",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADD_JOY_HANDLERS",
+   "kind": "code",
+   "va": "0x0052CDD0",
+   "len": 32,
+   "sha256": "6e9bd1d5b3849b4e4396832a8bb5d2cfc7a8843f8d04c1d434e3f30978312474",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MAKE_CONTROL_MASK",
+   "kind": "code",
+   "va": "0x0050D2D0",
+   "len": 32,
+   "sha256": "3a0c575b09ed99751bea4fb741f2f9a34a1890a397b2a6b6f6f2548c90278fde",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_CONTROL_MASK",
+   "kind": "code",
+   "va": "0x00537950",
+   "len": 32,
+   "sha256": "9f6e2ea79d39a3a1d3d5dd25805c72eaf7324dc90d0cbd53dff89c90aed26bc4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_TICK",
+   "kind": "code",
+   "va": "0x005663B0",
+   "len": 32,
+   "sha256": "d7008d29cd378e393284717d40ef2ca50e21f6fb9a4dddc4cf12de2ca1468c36",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CRT_MALLOC",
+   "kind": "code",
+   "va": "0x00575620",
+   "len": 8,
+   "sha256": "6164fc8c20eb63a84a8a99cf6d81089dbb4230a1a260b3d445ee9679bf706956",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CRT_FREE",
+   "kind": "code",
+   "va": "0x00575630",
+   "len": 8,
+   "sha256": "66c27d039716c72ddf3677581f02c5c6851a58134a2cb5121a5d63ca6745b52d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_DEBUG_PRINT",
+   "kind": "code",
+   "va": "0x0050D510",
+   "len": 8,
+   "sha256": "06b4dd03c76c24580470561563580a0b08daffd26686f2aad44ea675e3a55f10",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CIHASH",
+   "kind": "code",
+   "va": "0x00505450",
+   "len": 32,
+   "sha256": "c2b75a81f63686d1c51f366fa5e5e3a069b329654b057a2697970fe07b500831",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BASE_NOTIFY",
+   "kind": "code",
+   "va": "0x0055B5C0",
+   "len": 32,
+   "sha256": "10bdf79ef812eadcbe9b8b3b5666294e33b1f399a8df03c68a61177a00fb88ca",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HANDLE_TEXTBOX",
+   "kind": "code",
+   "va": "0x0054E5B0",
+   "len": 32,
+   "sha256": "113f6672e5d361825de942191d2209fc12513f261655c88530b94603bf99c533",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEND_MSG_TO_FNG",
+   "kind": "code",
+   "va": "0x0055DDA0",
+   "len": 32,
+   "sha256": "b7f9a45cda84f9fdfa681aee20b1eb875cfbf382f2e4a6737653ce43739fcea2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEND_MSG_THIS",
+   "kind": "code",
+   "va": "0x0055DC20",
+   "len": 32,
+   "sha256": "8269b7bcb6212605067e4ebab2071cf997428bdbddd73e2ce35fb81c4947df34",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_BROADCAST_MSG",
+   "kind": "code",
+   "va": "0x0055DDE0",
+   "len": 21,
+   "sha256": "5dbfc4153811209bfe2c2e07c2288492e8fba365ec25c6574585a5a496605efd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEND_MSG_ALL",
+   "kind": "code",
+   "va": "0x0055DC50",
+   "len": 32,
+   "sha256": "fda19f7292e28f9cdd4687f6f75f53a3a6deac748f61cea911a9f1ce27fd7ef2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SEND_MSG_QUEUED",
+   "kind": "code",
+   "va": "0x0051CDF0",
+   "len": 32,
+   "sha256": "5d43921e3818d82d30c1ba60bbf14dd8182834c666b5edd5299241a048eff296",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_QUEUE_UI_MESSAGE",
+   "kind": "code",
+   "va": "0x0051AA20",
+   "len": 32,
+   "sha256": "ed28ca515dfb35b93f06e2833e320523efd154e57c42be94d24c62a30b717118",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UI_PUMP",
+   "kind": "code",
+   "va": "0x00541FC0",
+   "len": 32,
+   "sha256": "8ed036ed080159ea72689cbd5e0afc66c2a42e22d4aa6b402362ba1cfb023d88",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UI_DELIVER_ELEMENT",
+   "kind": "code",
+   "va": "0x005367E0",
+   "len": 32,
+   "sha256": "cf5e8ac56deee48175b343b3d0fda397cb038ab03dc2f80f78018844510bdec5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FNG_SCRIPT_RUN",
+   "kind": "code",
+   "va": "0x0052C7C0",
+   "len": 32,
+   "sha256": "040bd66c022a4cee09f67426f0bf24ca84cd4bc220bdcd7fc11e048b2abf7677",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_MSG_DISPATCH_A",
+   "kind": "code",
+   "va": "0x0055DDC1",
+   "len": 18,
+   "sha256": "c3bc5165ce0dad1e38da40d8bedd701981433682a8d4e52c6d92d7f4e552ad8f"
+  },
+  {
+   "name": "NFSU2_SITE_MSG_DISPATCH_B",
+   "kind": "code",
+   "va": "0x0055DC3C",
+   "len": 20,
+   "sha256": "7d751b47b97979f2651c32d4d45f4d860dc39b66b666e065ebd9cc536fd6017d"
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_LANG",
+   "kind": "code",
+   "va": "0x0050C900",
+   "len": 32,
+   "sha256": "c30f157b4a0b62020c1d69d2365279717457512812c2f08c56ece0e45aafe4f5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_LANG_H",
+   "kind": "code",
+   "va": "0x00495460",
+   "len": 32,
+   "sha256": "5bb8498c1ff95b35dadf25675e7e4ceda6ca483a6566d86e168b6c2ffdbc918e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_LANG_N",
+   "kind": "code",
+   "va": "0x00495490",
+   "len": 32,
+   "sha256": "d4087f1377d968bbd4a0615381c9032441546ba38adb1de0770e5279570f86d6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_FMT",
+   "kind": "code",
+   "va": "0x00537B30",
+   "len": 32,
+   "sha256": "7c91ffdcef12de64a6895defb25865ce55133ab8a5d41947b685e4cb4d771191",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_FMT_H",
+   "kind": "code",
+   "va": "0x00537B80",
+   "len": 32,
+   "sha256": "f41d9148440a9362a62f5ff36a7b46deb15365b2936e28e60aefd7b2decdfc97",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_FMT_SHOW",
+   "kind": "code",
+   "va": "0x00537BE0",
+   "len": 32,
+   "sha256": "19c90e94f3ab4562bd676f0a6a9dc12008b0ff7aace8d299c10e13806d6cd583",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LANG_STRING",
+   "kind": "code",
+   "va": "0x004FFA80",
+   "len": 24,
+   "sha256": "e3b20518fd0de564fe530d3f459490f0876e3f2f335a82d0c3999f8b0ffd1055",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_LABEL_WCHAR",
+   "kind": "code",
+   "va": "0x00537AB0",
+   "len": 27,
+   "sha256": "1e84b8d6f1bdbeea6a703f583e95187c72bd934040fdd76bf2b0a07f8cd2c921",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UILABEL_SETSTRING",
+   "kind": "code",
+   "va": "0x00535FE0",
+   "len": 32,
+   "sha256": "57c23f45a23261e70230c9dab5f388050f44cfbac77404f4dacbe17e8f10ae04",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UILABEL_SETWCHAR",
+   "kind": "code",
+   "va": "0x00535F40",
+   "len": 32,
+   "sha256": "01e174f4fd24112270eb5fa7a511ef1af7fa3dc8fc0473835320219dc511efa5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_LABEL_BY_HASH",
+   "kind": "code",
+   "va": "0x00537A10",
+   "len": 32,
+   "sha256": "d0cf7d8b53f1ab8b8e840b0b8cb55752ebd4052e0566d65d621ba651023a5999",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_TEXTURE",
+   "kind": "code",
+   "va": "0x0050C990",
+   "len": 28,
+   "sha256": "fa9586ed49eebba87edbe8bb7f45426dc43ac8840765f48e5acd9483c2f2d7ae",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_TEXTURE_BY_NAME",
+   "kind": "code",
+   "va": "0x00495400",
+   "len": 32,
+   "sha256": "cfa610028d02d5979085575732f682114ac5ede7a32fdd95522da408c8e02f3e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_TEXTURE_BY_HASH",
+   "kind": "code",
+   "va": "0x00495430",
+   "len": 32,
+   "sha256": "27a720ee2237438a3782191de036546658f5a2e921882f81be6e368728e27591",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_ELEMENT",
+   "kind": "code",
+   "va": "0x0050CA50",
+   "len": 32,
+   "sha256": "8d986ef8430054f76f1b00f130b5757525f05c06235e1ea9da211b4d6e4f32e7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HIDE_ELEMENT",
+   "kind": "code",
+   "va": "0x0050CA00",
+   "len": 32,
+   "sha256": "95a90a0f5b68904f505fbabc3ed39d0a0219bd7940a765e43d373c4ee1f6c55d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_BY_NAME",
+   "kind": "code",
+   "va": "0x00495500",
+   "len": 32,
+   "sha256": "f692c202bf198ea9680d9014e588f7b673d6ee10bb542d2e7f945b197e90152f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HIDE_BY_NAME",
+   "kind": "code",
+   "va": "0x004954C0",
+   "len": 32,
+   "sha256": "67ec617d9d1fe42867da0ef4a451243d50cb350a03ad23a2fe5d676e779b656b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_BY_HASH",
+   "kind": "code",
+   "va": "0x00495520",
+   "len": 25,
+   "sha256": "2188c845d8cd08de479053e1d3aea0da52cd80f8251468501d0b1d04127e333e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HIDE_BY_HASH",
+   "kind": "code",
+   "va": "0x004954E0",
+   "len": 25,
+   "sha256": "acf3a87bd416b159798163a23fea5e85ed94c25469502c7a58f7ff44109ee0a1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_SET_CENTER",
+   "kind": "code",
+   "va": "0x0051D4D0",
+   "len": 32,
+   "sha256": "0cb657051e8346d32ea00bc7edfb3fb30b53cedc972c43dcdf7b7c412e769f60",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_GET_CENTER",
+   "kind": "code",
+   "va": "0x0051D620",
+   "len": 32,
+   "sha256": "aef603113f27605b9a77772f9d43906098d97d9d862d9b6e8020088dc38e8e66",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_SET_COLOR",
+   "kind": "code",
+   "va": "0x0051D7F0",
+   "len": 32,
+   "sha256": "ca3ca676a63bcba0d9e9e100495e2c13bacf6c25c761b338f83dc23d7ffdfb20",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_ANIM_BY_NAME",
+   "kind": "code",
+   "va": "0x0051CF70",
+   "len": 32,
+   "sha256": "57d55dd9df6560d421261120c2ec0c5e9c857d5a57f2c3a5a09e245d7e545dae",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_ANIM_BY_HASH",
+   "kind": "code",
+   "va": "0x0051CFE0",
+   "len": 32,
+   "sha256": "504bd3a5217db59ccfe5b525f4bdfd7a064244ecf5f162ae0dd77d1575b94656",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SET_ANIM_H_NAME",
+   "kind": "code",
+   "va": "0x00537C00",
+   "len": 32,
+   "sha256": "1398e426815cfb8509f87b59a1e08d09bfce58202909d1c3ed17eb117153a496",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_SCRIPT_RUNNING",
+   "kind": "code",
+   "va": "0x00537D40",
+   "len": 32,
+   "sha256": "d7617b053048a396210ed0ee86cd300abc146d8bdfef76a3c1bb8bb653655f84",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_ANIM_ONGOING",
+   "kind": "code",
+   "va": "0x0051D040",
+   "len": 32,
+   "sha256": "5008486bc4e3dff5c8620f1d7b3cfaa98e5a35033925a00fb771aaf33264d427",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_ELEM_TOPLEFT",
+   "kind": "code",
+   "va": "0x0051D070",
+   "len": 32,
+   "sha256": "31fe0c818106d82cfcd04e67a6221341720b9f801b0c9f600ae31d5d18867d20",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_ELEM_RIGHTBOT",
+   "kind": "code",
+   "va": "0x0051D170",
+   "len": 32,
+   "sha256": "a1dd3b5cd5f394bc7799a4e486c660afc31204d59afd097143dcf090c1c24ed3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_ELEM_RECT",
+   "kind": "code",
+   "va": "0x0051D9F0",
+   "len": 32,
+   "sha256": "aa32c897125b18458d0dc25c304357650740e3e9294ff5aa944c90dbebd67e65",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_IS_POINT_IN_ELEM",
+   "kind": "code",
+   "va": "0x0052D020",
+   "len": 32,
+   "sha256": "d52995d35d14116f83b00a56ad537744a04b29953f482b71f30339457c4c59e6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SHOW_DIALOG",
+   "kind": "code",
+   "va": "0x00558020",
+   "len": 32,
+   "sha256": "963163618145856850c9adacb522abb6164982114fead2ccfc74fa1e87e69278",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VISIT_UI",
+   "kind": "code",
+   "va": "0x00504880",
+   "len": 32,
+   "sha256": "c65190de1b303777c0806296842ef978822a2a13c680eea01e19b7dad369d883",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VISIT_CONTAINER",
+   "kind": "code",
+   "va": "0x00504830",
+   "len": 32,
+   "sha256": "ed9802e2a61b14f7ca841db541ce59553d56ec8ea9fcb6f8e1b9eb180ea6c01b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VISITOR_BY_HASH",
+   "kind": "code",
+   "va": "0x005048D0",
+   "len": 25,
+   "sha256": "b7c5ac638c74282457e996dbe9e7d1ad830c9b44b4dce63013f73990705bc59a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UI_FIND_BY_KEY2",
+   "kind": "code",
+   "va": "0x005048F0",
+   "len": 25,
+   "sha256": "b5d045a48dc85baf48b16ecb54ad7a33e1c16188a687b46ed959d3b6f00024c7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FIND_ELEM_BY_HASH",
+   "kind": "code",
+   "va": "0x00517F80",
+   "len": 32,
+   "sha256": "ed26cf3c2a708cf398717554f37039f34841487f5ff7a233a8dd120ae77fb059",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CONNECT_RESOURCES",
+   "kind": "code",
+   "va": "0x00518140",
+   "len": 32,
+   "sha256": "71650b62cfb40d4db82f4bdc14975fa0d3216ffe52af23ad1e640591ee6b9645",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LIST_ADD_AFTER",
+   "kind": "code",
+   "va": "0x005053B0",
+   "len": 32,
+   "sha256": "6e697ad96c2e8f3dc692f0fc04f7094cb83ebd336b8b59d082e41aea6e03f070",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_OPTION_ROWS",
+   "kind": "code",
+   "va": "0x004DBA50",
+   "len": 32,
+   "sha256": "ca5293c5c935e3b437b2907eef30c72c560c3fefa275f9cd758dee17fd27d084",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DESTROY_OPTION_ROWS",
+   "kind": "code",
+   "va": "0x004CB7C0",
+   "len": 32,
+   "sha256": "a3a35ede13b69ebeadb085259ac8be4136a1deb8f1f35f28bc07aaf8bc512215",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_FNG_SECTION",
+   "kind": "code",
+   "va": "0x0051BD30",
+   "len": 32,
+   "sha256": "587aba6f98843fcde513e564afe7d229b28206f63e1899308c51fad9a1554235",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_FNG_SECTION",
+   "kind": "code",
+   "va": "0x005425A0",
+   "len": 32,
+   "sha256": "235f89665cb90ceb542c632a5746cc2907bde62c5068b0ce59a55a94e6e84503",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_LANG_SECTION",
+   "kind": "code",
+   "va": "0x005125B0",
+   "len": 32,
+   "sha256": "7b720d258cf1e3a3669e860a090d6e110455374d108fab74dd3aa0bca7c26d07",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UNLOAD_LANG_SECTION",
+   "kind": "code",
+   "va": "0x004FFAE0",
+   "len": 32,
+   "sha256": "5518955e48c42e7a5728ce890568d0b69e3f5fa587b0f5cf7cb85aeed72f7c9b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PACKAGE_ADD",
+   "kind": "code",
+   "va": "0x0051BCA0",
+   "len": 32,
+   "sha256": "f68cc3bc00866001e76b7373c2ffa59057304c3efc6d970a36117936ff7f5b4e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HUFF_DECOMPRESS",
+   "kind": "code",
+   "va": "0x005744C0",
+   "len": 32,
+   "sha256": "5dfc12429af37db859a10cfa724b2900f38ee3b0384e189025ef6d79ed1d16c8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_HUFF_EXPAND",
+   "kind": "code",
+   "va": "0x00573840",
+   "len": 32,
+   "sha256": "5a7b1e31072d0b5d1843240d7d4da6abd3511102e24bbfb8e6f386fb24c7b9ff",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_RESL",
+   "kind": "code",
+   "va": "0x00518380",
+   "len": 32,
+   "sha256": "8b4987c8818e5deb9ea3a34e5d949a38a8853ef35a878c72d7a491e9518829a1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_OBJL",
+   "kind": "code",
+   "va": "0x005554A0",
+   "len": 32,
+   "sha256": "235fa5292243de2aa2c22a757570b27fc4960fa05c17a8f2521091926a0d4671",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_TARG",
+   "kind": "code",
+   "va": "0x005184E0",
+   "len": 32,
+   "sha256": "3c5250782c8e920a9367b932a58e4acb9814c454207e3250b30441d042e44d49",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_PKGR",
+   "kind": "code",
+   "va": "0x00551580",
+   "len": 32,
+   "sha256": "9e7dd97a81d941b4706be747d1dcb7b73e8f48bc18d20dc5398d183c53470e3b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PARSE_TYPS",
+   "kind": "code",
+   "va": "0x005049A0",
+   "len": 32,
+   "sha256": "7b171edd58a835837f50a9b627b396301e7b9f3516f57c4fd36fd64bc786d4cb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PACKAGE_STARTUP",
+   "kind": "code",
+   "va": "0x0052B370",
+   "len": 32,
+   "sha256": "c3a7ebfb03bdbb84be786e42688323389e30265513cc3a5b7bf3bb00d3806ef8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_PACKAGE_STARTUP",
+   "kind": "code",
+   "va": "0x005557D4",
+   "len": 32,
+   "sha256": "cc746028dc11bedfe5aa33e3c1496cb07a4651982267b0bf34242848f6c5df2e"
+  },
+  {
+   "name": "NFSU2_CHEAT_INPUT_VTABLE",
+   "kind": "data",
+   "va": "0x007A0604",
+   "len": 16,
+   "sha256": "8d0628bfad375e4eb56a9f04fead151b8588ec432e4cb200bb8f2f7446212539"
+  },
+  {
+   "name": "NFSU2_CHEAT_STR_AD_BESTBUY",
+   "kind": "data",
+   "va": "0x0079C1B8",
+   "len": 16,
+   "sha256": "7cbaee64e19419a5d84b5dc7a4739cf6560b8801bf0055dc192d33d458f78aee"
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_INIT",
+   "kind": "code",
+   "va": "0x00575770",
+   "len": 32,
+   "sha256": "64d1c9fa0587223c0933bf52065e0a646ead62571a06da9177f477b9984c40c4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_RESET_LATCH",
+   "kind": "code",
+   "va": "0x00575FD0",
+   "len": 32,
+   "sha256": "1f6114b75ab715dec82ec68b439706e556ddab5f2da2160b70ff91156620b0a1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_TRIGGERED",
+   "kind": "code",
+   "va": "0x00576000",
+   "len": 32,
+   "sha256": "157dfbe783e3e3c0521424fa35783f868252779a9ec6fe5cf826e7c0d29577a9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_UNDO_GROUP",
+   "kind": "code",
+   "va": "0x00576050",
+   "len": 32,
+   "sha256": "e5b43f5c2b4ba717e3a7af152d6894030d29622497342fa2379f32a925f6f47c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_EXTRA_MONEY",
+   "kind": "code",
+   "va": "0x00576090",
+   "len": 14,
+   "sha256": "d59d83ed84d21d9befe41ffdf506879fcb0a7bdb64690b106a03cd19a221382a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_APPLY_CAREER",
+   "kind": "code",
+   "va": "0x005760A0",
+   "len": 32,
+   "sha256": "f17fb77b4b73c5a0a2c215b7868216d064a4a036d0d73ecefc93dc2f9d08129a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_ENABLE",
+   "kind": "code",
+   "va": "0x00579C90",
+   "len": 16,
+   "sha256": "462285d9cf99243d211691dda1d76e7830dee1b4e30ddbd25103efc4cc16234b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_DISABLE",
+   "kind": "code",
+   "va": "0x00579CA0",
+   "len": 16,
+   "sha256": "1a9ea4a849460150ec92dc73d111e387b0f0d549db468cc2e95afb40cc95158a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_MATCHED",
+   "kind": "code",
+   "va": "0x00579CB0",
+   "len": 32,
+   "sha256": "074621774477052fe88acd7ad13b69f1222cddc28490bf3fdcc06beb5cc5e8db",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_CAR_BY_CHEAT",
+   "kind": "code",
+   "va": "0x00579D30",
+   "len": 32,
+   "sha256": "982a94730f8c2541af5ae8316b87fa130c0042d161c27972f2ec28f48a7f2597",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_IS_REGMEBABY",
+   "kind": "code",
+   "va": "0x00579D60",
+   "len": 16,
+   "sha256": "47a6c97446c02845ae9ecca183b1a7f9c94111d9754ec1cff29f918568c3e45a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_IS_SPONSOR",
+   "kind": "code",
+   "va": "0x00579D70",
+   "len": 16,
+   "sha256": "c5be288c43603b17f2a3435f956347d6736f58d30aff08d6c35a52bf9b79267f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_IS_VISUAL",
+   "kind": "code",
+   "va": "0x00579D80",
+   "len": 16,
+   "sha256": "6cead45876337dbef6095554e741a9d288b8f0532724c2b6b9db04cc9618e76d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_IS_PERF",
+   "kind": "code",
+   "va": "0x00579D90",
+   "len": 16,
+   "sha256": "84e225ba97113d7237a412801fe4f90fc218db21ce3289a8b1c5c934d183ada9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_IS_VINYL",
+   "kind": "code",
+   "va": "0x00579DA0",
+   "len": 20,
+   "sha256": "323304d620d337585d4160ac800f6f88812856f74437d697edefae5907d435fa",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_CHECK",
+   "kind": "code",
+   "va": "0x0057B8B0",
+   "len": 32,
+   "sha256": "b174fc58896a54f32215b7ca44b6a4d3aaf5c773e0aafb1a5f1b343bea4a5583",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_UI_HANDLE_KEY",
+   "kind": "code",
+   "va": "0x0055DBD0",
+   "len": 32,
+   "sha256": "dc07e0faf9977d218128b0adbf4558fbafa433c4ad47d4109464c60e2e9d707d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MAIN_WNDPROC",
+   "kind": "code",
+   "va": "0x005CCD60",
+   "len": 32,
+   "sha256": "4fb5449fb0756092abfb08c25d07f387a03557b173f0d86396039fefd7c9a8e4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_CTOR_THUNK",
+   "kind": "code",
+   "va": "0x0077DCA0",
+   "len": 22,
+   "sha256": "fb49ce680dda0b2612ab048e4f19871f87cf9dd6b8aa4b74b25edde4919f0edd",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CHEAT_DTOR_THUNK",
+   "kind": "code",
+   "va": "0x007821D0",
+   "len": 11,
+   "sha256": "6f5b78019615b8365879d56f4985b0b99eadaeccb22c58f85b2c6d46cb75eefc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LSSPLASH_CTOR",
+   "kind": "code",
+   "va": "0x004A90F0",
+   "len": 32,
+   "sha256": "f60622e7c4c5047cc2df5bdd804bbed81291c18d7036cbe8bfbedba120fe1910",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LSSPLASH_DTOR",
+   "kind": "code",
+   "va": "0x004A92B0",
+   "len": 32,
+   "sha256": "ed6a21eb5e8c93b3c24587b0201b9985d93075e9e793e4e610147b53dbe7309c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STRLEN_NULLCHECK",
+   "kind": "code",
+   "va": "0x0043DBB0",
+   "len": 26,
+   "sha256": "ce823b5a2fa97cf59781b19bb55176141c57dc94d0d835c34bd08c50f7d9d944",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PLAY_UI_SOUND",
+   "kind": "code",
+   "va": "0x0051DE60",
+   "len": 32,
+   "sha256": "19dd5d2179509afd65ca39397ac49b507dfe18244305e4915a7c26935651b085",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VISUAL_PART_AVAIL",
+   "kind": "code",
+   "va": "0x00529D60",
+   "len": 32,
+   "sha256": "da40e3bd456226621cb0e12dd8db6e6ad3aeff1e405e596da03c8a2cada162e8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_PART_AVAIL",
+   "kind": "code",
+   "va": "0x00529E30",
+   "len": 32,
+   "sha256": "f8ab1903c41c40e71cbadbb49ae418144a4d372c8c98f9eb56cb23715e87219e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PERF_PART_AVAIL_B",
+   "kind": "code",
+   "va": "0x0052A110",
+   "len": 32,
+   "sha256": "24bdd03bce9b3a8c5ef22dd050c1c3094c03efc71441f3d5adf09109ad889097",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_VINYL_AVAIL",
+   "kind": "code",
+   "va": "0x00515500",
+   "len": 32,
+   "sha256": "f1b234f1fc4a74bd2f6f20c95043d1468c92dec222620baab9329b58fec44afa",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_TABLE_BASE",
+   "kind": "code",
+   "va": "0x00575F56",
+   "len": 32,
+   "sha256": "4759c75840ed8c849fac29124d27126395f316497d32b9e5cb0ce185e4ad3d27"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_TABLE_COUNT",
+   "kind": "code",
+   "va": "0x00575F5D",
+   "len": 32,
+   "sha256": "a4545054c6b6d24dd4ea84742fc6554bbae34b0808837d5f76366f4da2252a39"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_ONCE_GUARD",
+   "kind": "code",
+   "va": "0x0057578E",
+   "len": 32,
+   "sha256": "b6a33831d5e5a083439756ea0fb5103113a7c371f55ca3c2b0c23755031d4482"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_ONCE_SET",
+   "kind": "code",
+   "va": "0x005757B6",
+   "len": 32,
+   "sha256": "36ce2751ccdb092a068d99969842df858dd6b7f4279ebe9dd379b7c03b775025"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_REGION_GATE",
+   "kind": "code",
+   "va": "0x00575F92",
+   "len": 32,
+   "sha256": "2c5cf4f1ccee735dcff1b96ef1ce45d726b6cf291976324e0cc352b728233d09"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_BESTBUY_OFF",
+   "kind": "code",
+   "va": "0x00575F9A",
+   "len": 32,
+   "sha256": "db558a94d6364ab2c4b77132286d5bbf436fb79485863632a111b2c8f0abde88"
+  },
+  {
+   "name": "NFSU2_SITE_WNDPROC_WM_CHAR",
+   "kind": "code",
+   "va": "0x005CCF55",
+   "len": 32,
+   "sha256": "67dc621a8fd5c5a080fe8f927fd1edadddddee50436cd8d7ed429984d5fbe11a"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_CHECK_CALL",
+   "kind": "code",
+   "va": "0x0055DC12",
+   "len": 8,
+   "sha256": "3d4ccb0f32c977a5e07cea7357360d3f61620987c335387fd856fdcd322a4885"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_MATCH_CALL",
+   "kind": "code",
+   "va": "0x0057B94A",
+   "len": 32,
+   "sha256": "ec4c3992708d502eaf5babff545d0ed5bc71581f8661384a43a687d25f96f567"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_SNIFF_ON",
+   "kind": "code",
+   "va": "0x004A9251",
+   "len": 32,
+   "sha256": "08ff294dcc10bafbdc0c188d26fb9f5a15b6d78d13b96075502c7e0eac4ade79"
+  },
+  {
+   "name": "NFSU2_SITE_CHEAT_SNIFF_OFF",
+   "kind": "code",
+   "va": "0x004A92E0",
+   "len": 32,
+   "sha256": "9da763138dab7300e801cfa48bb2856417b329ebc2c1701c0d00f0a1ffaf8804"
+  },
+  {
+   "name": "NFSU2_FN_POOL_FREE_PUBLIC",
+   "kind": "code",
+   "va": "0x00440540",
+   "len": 32,
+   "sha256": "9260c2e776b606400748fcbf6b2b669583524d6e7bc9c444166e2acd24ea3648",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POOL_INTEGRITY",
+   "kind": "code",
+   "va": "0x0043FEF0",
+   "len": 32,
+   "sha256": "7b216faf43ff71355408220d0e9a083973559c2b9ed1aa9ed8a6d7bce168f34f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POOL_ADDBLOCK",
+   "kind": "code",
+   "va": "0x00440090",
+   "len": 30,
+   "sha256": "dbc0f5d133785fc7bd160d5185812e069b80139875ad40103e44b4654ab80f20",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_ALLOC_GUARD_SET",
+   "kind": "code",
+   "va": "0x004404FB",
+   "len": 32,
+   "sha256": "35c6417f7ed60b56c27e5cb0ce1c6f3049242cb7f28f3d907b4dd98bf9392200"
+  },
+  {
+   "name": "NFSU2_FN_CREATE_POOL",
+   "kind": "code",
+   "va": "0x00440330",
+   "len": 32,
+   "sha256": "507c575a6f97e2d2a9ea9a92c3d1e01ab3e11268607100f787f91986ff6416f6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POOL_ALLOC",
+   "kind": "code",
+   "va": "0x00440820",
+   "len": 23,
+   "sha256": "72f33b7fa3f35c29ad7fdea6d3457bca175c1be0e0f0848b78a8df828286e659",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_POOL_ALLOC_TAGGED",
+   "kind": "code",
+   "va": "0x00440390",
+   "len": 32,
+   "sha256": "91d63b1e5bb628d5ce55aeb8e4a8eb012d7d0aa6b0ecc580763594b60f823375",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SETUP_POOLS",
+   "kind": "code",
+   "va": "0x0057ED10",
+   "len": 32,
+   "sha256": "ee16218bf11a6f68412baafd5d6763ae1c43f99410955f2a082f0b814be50cbe",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_SLOTPOOL",
+   "kind": "code",
+   "va": "0x00440DF0",
+   "len": 32,
+   "sha256": "4dfecd6872bb30a2bf3f3a03c58d3fae01983c79414d4a66a7f0c247c32ad240",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ALLOC_SLOTPOOL",
+   "kind": "code",
+   "va": "0x00440B40",
+   "len": 32,
+   "sha256": "3be4cd8f22712379b916c8fdeb312872b22cc836bff7a1b99a5e7f89bad0cbd4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_SLOTPOOL_NAME",
+   "kind": "code",
+   "va": "0x00440B72",
+   "len": 32,
+   "sha256": "bb87378b737d92a6c6454db4286562437c395c590ea3ce1876c042f50c9ee98b"
+  },
+  {
+   "name": "NFSU2_FN_RCMP_ALLOC",
+   "kind": "code",
+   "va": "0x004FE2B0",
+   "len": 32,
+   "sha256": "ca026a41a270fcd04cdd14507c51ad02901707e61c21fbd2714dc4f14bd06b54",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FRAME_SCRATCH_INIT",
+   "kind": "code",
+   "va": "0x0048CD60",
+   "len": 32,
+   "sha256": "3adf8013d426b15b86af101842f0d6e8dbf4658178fbd4036a91ceb01f45071f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_GET_LABEL_TEXT",
+   "kind": "code",
+   "va": "0x004FF9D0",
+   "len": 32,
+   "sha256": "606c54642fe9e491c3a22c426a26444e8ce81efd0bce40af2e1afe47d16f5e2c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_PER_FRAME",
+   "kind": "code",
+   "va": "0x005D2BBA",
+   "len": 32,
+   "sha256": "2f9f7e7e72b9226e83d466e9f94cab6f06cbab726f7ba9ef2363401adbc9009e"
+  },
+  {
+   "name": "NFSU2_SITE_PER_FRAME_NEXT",
+   "kind": "code",
+   "va": "0x005D2BBF",
+   "len": 32,
+   "sha256": "d922d44cfe2664259c0dfe6a537227ee5110606d98ce7c9d0a9f0aa7410c0395"
+  },
+  {
+   "name": "NFSU2_SITE_COLL_REGISTER",
+   "kind": "code",
+   "va": "0x005D80F0",
+   "len": 32,
+   "sha256": "bf2d02aa69d499328bed4adc44037d94544afbf6187fd7ccc241a2a321c2fadb"
+  },
+  {
+   "name": "NFSU2_SITE_GRAPH_PREBUILD",
+   "kind": "code",
+   "va": "0x0057A725",
+   "len": 32,
+   "sha256": "d43d8b048851449d4c79052f71192372afe5b1efa0a654eaf40bc6cf63836109"
+  },
+  {
+   "name": "NFSU2_FN_AUDIO_SETUP",
+   "kind": "code",
+   "va": "0x004859B0",
+   "len": 32,
+   "sha256": "bfe72728ef7f0bdf9426b7c610035997c286dab44f89c873d4680b66e19fcfd0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AUDIO_MGR_CTOR",
+   "kind": "code",
+   "va": "0x004585A0",
+   "len": 32,
+   "sha256": "4274cf0e62f679239f2066a33972900cf62b6aab38b75132aa918b9bc2a6b6e1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AUDIO_PLAY_ID",
+   "kind": "code",
+   "va": "0x00458520",
+   "len": 32,
+   "sha256": "6cbbb339ae3935f06f10b5d8c88758028674771488abc3ea5eb89761044d6738",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AUDIO_TICK",
+   "kind": "code",
+   "va": "0x00483B40",
+   "len": 32,
+   "sha256": "8e766195a01014bd8f1e38f37f03cfa083b243fb31da79a54eb008f32d299438",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AUDIO_DEBUG_PRINT",
+   "kind": "code",
+   "va": "0x004691C0",
+   "len": 32,
+   "sha256": "064a77041cb8ae11abae973d306015711907b9ac5984e7e585c35e282af7bce3",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MIXER_POOLS",
+   "kind": "code",
+   "va": "0x004678C0",
+   "len": 32,
+   "sha256": "7156f74dde7e7846153a981a2ab2e1ac6b5c3b098442af8ee9a1722480a62f5e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_FE_BANKS_LOAD",
+   "kind": "code",
+   "va": "0x00486650",
+   "len": 32,
+   "sha256": "ef7b53b102e3982fba15066ced4327b2f5f2cf723fd33e14c64d588322147fb8",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_EVENT_SYS_LOAD",
+   "kind": "code",
+   "va": "0x00486510",
+   "len": 32,
+   "sha256": "4268b27ebf0fb07d1404771f2a0171cb10420ee52f9801e7a0294ba82fae40a9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_AUDIO_TICK_LOOP",
+   "kind": "code",
+   "va": "0x005814A8",
+   "len": 32,
+   "sha256": "806fd92e8e5a9b8bd6e651a0332171d2e894e51df4d56930a6cc43574e1a86e4"
+  },
+  {
+   "name": "NFSU2_SITE_AUDIO_TICK_WNDPROC",
+   "kind": "code",
+   "va": "0x005CCDDE",
+   "len": 32,
+   "sha256": "6f94fbddddb026287d598f182f7bb6d50299f7eb0da2c2606f147d9bf4652a19"
+  },
+  {
+   "name": "NFSU2_FN_GAME_LOOP",
+   "kind": "code",
+   "va": "0x005811C0",
+   "len": 32,
+   "sha256": "3018240ba51c1158d634fe84249205c923ff04ceacbff0d0fc9bdf3fa4eb1127",
+   "start": true
+  },
+  {
+   "name": "NFSU2_STR_PLAYWHEN_FE",
+   "kind": "string",
+   "va": "0x00789BD8",
+   "len": 2,
+   "sha256": "9a1954243a3851247769c8525d22faf6addfb36cd3fb347449b14c1e18a98214"
+  },
+  {
+   "name": "NFSU2_STR_PLAYWHEN_IG",
+   "kind": "string",
+   "va": "0x00789AF4",
+   "len": 2,
+   "sha256": "27aeddca3a28b282936576a3d6c49eee2ad2c7a52b441bacd081cd93e748a235"
+  },
+  {
+   "name": "NFSU2_FN_TRAX_PICK",
+   "kind": "code",
+   "va": "0x0046B6F0",
+   "len": 32,
+   "sha256": "910c4e4abdfe659d917f299c1b2f1c8b0d5e580fe783fbcd51b059bb10642dd5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRAX_WRITE_MASKS",
+   "kind": "code",
+   "va": "0x0046BAA0",
+   "len": 32,
+   "sha256": "3c1a85682f39f3cc08b654eb9c0847cb7170eac932a75f5d5fabef75d9ebb19a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MUSIC_TICK",
+   "kind": "code",
+   "va": "0x0047B080",
+   "len": 32,
+   "sha256": "d850c1e901f2f245532bc81ed1f911a8485dc472a4dcc1ddb6a7a015887ba5a4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRAX_REBUILD_MASKS",
+   "kind": "code",
+   "va": "0x00479220",
+   "len": 32,
+   "sha256": "99d0921650f304d97de247e917d7d1c977dcf55568991da8a1e9786797bcba83",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRAX_PLAY_INDEX",
+   "kind": "code",
+   "va": "0x0047AF90",
+   "len": 32,
+   "sha256": "48dc2e5014fcdf24149ff4073562e14b02879d42c95e7213d665fd4582c66522",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRAX_PLAY_SHIM",
+   "kind": "code",
+   "va": "0x004580E0",
+   "len": 21,
+   "sha256": "212c5c7f71ee2b12d5652d1a347752fd0cc0b659f1b8aa5d46500d9aa7c0a461",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STREAM_PLAY",
+   "kind": "code",
+   "va": "0x007399E0",
+   "len": 32,
+   "sha256": "e865785a152dbfe46a114a68e2388916d271f85cf616ddb06a9546d467910621",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_STREAM_STOP",
+   "kind": "code",
+   "va": "0x00739030",
+   "len": 32,
+   "sha256": "8c937eadaf1f0a53eebdc4f4392e98d3cdedfb26323cdaca7cbdeb40834e718b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MPF_LOAD",
+   "kind": "code",
+   "va": "0x00485A50",
+   "len": 32,
+   "sha256": "21bba028285941a112c57fffe0761f05775915520a1e4d3ee37b6ca3885ce91c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MUS_OPEN",
+   "kind": "code",
+   "va": "0x0047B660",
+   "len": 32,
+   "sha256": "1034100ce77ab6580aad01136415127ba6179cde6cee83958fff2b4d86269532",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_TRAX_BOUND",
+   "kind": "code",
+   "va": "0x0047AF95",
+   "len": 32,
+   "sha256": "b9059825f7587987ca28561ce3b262fb0840ce7865da5d3c455af52db812339d"
+  },
+  {
+   "name": "NFSU2_FN_MIX_BIND",
+   "kind": "code",
+   "va": "0x00735800",
+   "len": 32,
+   "sha256": "f6a03ab97d7b07ddcdac492f7b28fdc7340fc6f269e03e0ce5f24520a585f6ea",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MIX_APPLY",
+   "kind": "code",
+   "va": "0x00735880",
+   "len": 32,
+   "sha256": "6acb15dd7a3bc77f8f6a9519c62e8fc921042a1fabf69ba7d84fcfed5aa5aa71",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MIX_BIND_ALL",
+   "kind": "code",
+   "va": "0x004587A0",
+   "len": 32,
+   "sha256": "b1091062414bfb916b8b7c2616fe2b934b59c73f1cffb7332dd19db535f87ea7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SOUND_MATRIX_BUILD",
+   "kind": "code",
+   "va": "0x0050CF40",
+   "len": 32,
+   "sha256": "d6a9ab4bc717db2bfdfbc641f41f2c014ea2d5b9c80bc67869d582fa883f93f1",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PLAY_FE_SOUND",
+   "kind": "code",
+   "va": "0x0050D150",
+   "len": 32,
+   "sha256": "d3302fcbd4719e80ce38d03a005911f6d71d89ef1778305b0aea1f1f447cc73d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CAR_AUDIO_INDEX",
+   "kind": "code",
+   "va": "0x00459240",
+   "len": 32,
+   "sha256": "2d4b846bcebcfc79316e7c67b62753283f1e42dafa92ed4671993d1b7be0c274",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_AI_ENGINE_PICK",
+   "kind": "code",
+   "va": "0x00476BD0",
+   "len": 32,
+   "sha256": "0272969301a5a1d31b62f1e85486d94ddec91958b3f0caad7847d1200551ff83",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MAIN_MENU_HANDLER",
+   "kind": "code",
+   "va": "0x004F98B0",
+   "len": 32,
+   "sha256": "56e7c6bbb74a01164670e5fb009bec7f3476f0fcd9929658c86fd3f2c5df3e67",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_SET_MODE_ONLINE",
+   "kind": "code",
+   "va": "0x004F98DF",
+   "len": 32,
+   "sha256": "4a07df9762f852552d1b37f09c4a72a83fc0a8c1e169d6dbc3ede3d548fc8a4b"
+  },
+  {
+   "name": "NFSU2_SITE_SET_MODE_LAN",
+   "kind": "code",
+   "va": "0x004AEE1A",
+   "len": 22,
+   "sha256": "9ec85738359e83f390b2396b48c1445c0ed287e74184ae7590b143ac0032889f"
+  },
+  {
+   "name": "NFSU2_FN_LAN_MENU_ENTRY",
+   "kind": "code",
+   "va": "0x004AEDE0",
+   "len": 32,
+   "sha256": "f6459c8ea38237107cff08a1cc7a00b05075cc4e0fb3520a422986baf798b785",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_LOGIN_FLOW",
+   "kind": "code",
+   "va": "0x004EFFD0",
+   "len": 32,
+   "sha256": "4755cff49d996ce896c2072dd735e01f072ba434dc737ffcc34b6b7d4c090372",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VTABLE_LOGIN_FLOW",
+   "kind": "data",
+   "va": "0x007977F0",
+   "len": 16,
+   "sha256": "47abfcb620991d075637205e554b9dd77e87ac280e7bc31efb8da205d73aa6db"
+  },
+  {
+   "name": "NFSU2_FN_LOGIN_FLOW_CTOR",
+   "kind": "code",
+   "va": "0x004E3960",
+   "len": 32,
+   "sha256": "85646ea40427ca456a241e34002b1acfd95fb59819543b7fc4f8dab176dd1120",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOGIN_FLOW_NEXT",
+   "kind": "code",
+   "va": "0x004B9690",
+   "len": 32,
+   "sha256": "fdd1ec3f9c9253750fe013145c8aee214f170c9db437748111d629bb09bebb1f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_SOCKET",
+   "kind": "code",
+   "va": "0x0074A220",
+   "len": 32,
+   "sha256": "27a7e8a0dcb6debdd5054ac8816bed4d2e6ef1c0d668266f801e0b6857ef147e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_START_OL_THREAD",
+   "kind": "code",
+   "va": "0x0074A1A0",
+   "len": 32,
+   "sha256": "70bd1c0ac0fcd70ab5028dcb22b0d3bad6648aef052c4d3b229043799912a5c4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_OL_THREAD",
+   "kind": "code",
+   "va": "0x0074BA50",
+   "len": 32,
+   "sha256": "178db4a6f081f294f07f722ab4fb2d954d4ab44c5dbf783ae034fed9df7a75e2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NET_SEND",
+   "kind": "code",
+   "va": "0x0074A5C0",
+   "len": 32,
+   "sha256": "9d484847b3e0b1396a7a9d0a5d94ccea6724f4c930231c227fac0eb792788fae",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_NET_RECV",
+   "kind": "code",
+   "va": "0x0074A6D0",
+   "len": 32,
+   "sha256": "947f63b81bf82bb9b22e9ab821db1597bc0ede955782c1e5fa0ff980a11c977c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_TRANSPORT_FACTORY",
+   "kind": "code",
+   "va": "0x00743680",
+   "len": 32,
+   "sha256": "d607d8011b69abcbe2f54d4aa0cc2461124a69e359a94b40e05cc34220b76983",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_SELECT_CALL",
+   "kind": "code",
+   "va": "0x0074A881",
+   "len": 32,
+   "sha256": "b6d619a0081e002ddb47206428baf04b66b0792580851e5613400940cca74217"
+  },
+  {
+   "name": "NFSU2_FN_LAN_DISCOVER",
+   "kind": "code",
+   "va": "0x00750160",
+   "len": 32,
+   "sha256": "2d5619841df7a4b8aa627da20ac2290be54aafdfe61cb2c5c7d61e42e55047ae",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LAN_DISCOVER_REPLY",
+   "kind": "code",
+   "va": "0x0074FAA0",
+   "len": 32,
+   "sha256": "8bc028330186cbabcac7b99114d8f8e3b2aa55584c4bf7011c5a79531992cd79",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LAN_COLLECT_REPLIES",
+   "kind": "code",
+   "va": "0x00743AA0",
+   "len": 32,
+   "sha256": "48997ad3a26b6859915f600c0247a1ff8a8a321ed09395e44d32a85257a628eb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_ADDR_TO_DOTTED",
+   "kind": "code",
+   "va": "0x00743140",
+   "len": 32,
+   "sha256": "fb8299d8ae97978bdbc4322c530e2569dfd9db961350f7f5ac114e48da24f0cb",
+   "start": true
+  },
+  {
+   "name": "NFSU2_STR_GMUTIL",
+   "kind": "string",
+   "va": "0x007D28AC",
+   "len": 6,
+   "sha256": "007ea6df0fe844e5b7c3d0c0f92d1ffc9005a6ef96d2f4a020f8aa2aa9099c94"
+  },
+  {
+   "name": "NFSU2_STR_RACE_MSG_NAMES",
+   "kind": "string",
+   "va": "0x007A11B4",
+   "len": 19,
+   "sha256": "1c6a875bd8063dd486d37d7def9f307a3dc78b34276f5a61a1175bb259999e24"
+  },
+  {
+   "name": "NFSU2_FN_NET_QUANTIZERS",
+   "kind": "code",
+   "va": "0x005EFAC0",
+   "len": 32,
+   "sha256": "431dfd61519dd81cc4e15bd14ddae01a3805ce31d03aca84b3e22a948a2cee2c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CONNECT_TO_SERVER",
+   "kind": "code",
+   "va": "0x00588630",
+   "len": 32,
+   "sha256": "09ea4276b1b9d7c52ffa854386e2f8bd10d62a00b22973c0b6e718589c786ed5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_PICK_LOCAL",
+   "kind": "code",
+   "va": "0x004CFFE5",
+   "len": 32,
+   "sha256": "e0a941de100ebd0a078779f8ce1bd96d7caeae77e59fb446596dbb54d15d4bfa"
+  },
+  {
+   "name": "NFSU2_SITE_START_SERVER",
+   "kind": "code",
+   "va": "0x004A2F5A",
+   "len": 32,
+   "sha256": "475f13bf11f35c916533464da77c213edabf030a422d27564a76269bc1105f01"
+  },
+  {
+   "name": "NFSU2_FN_NEW_DROPS_POOL_ID",
+   "kind": "code",
+   "va": "0x006D7110",
+   "len": 14,
+   "sha256": "3446317491855b4fe7644662f3e5173ba3baaa5594706ea00b3faf20a1361c0b",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CREATE_ONLINE_POOL",
+   "kind": "code",
+   "va": "0x005EFE30",
+   "len": 32,
+   "sha256": "46e8655c0998becb8ce2f1b79eefb608c7eba1da540d59827655393207cb6366",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VTABLE_OL_GAMEROOM",
+   "kind": "data",
+   "va": "0x0079602C",
+   "len": 16,
+   "sha256": "67fa0bbc579480b0c2c0512fd2c93553e3fe131f47feb1af5bc16f54618a8e53"
+  },
+  {
+   "name": "NFSU2_FN_OL_GAMEROOM_CTOR",
+   "kind": "code",
+   "va": "0x004E4320",
+   "len": 32,
+   "sha256": "ef71503f2bd920120a4321a69138ec2f098c04554193d45d3a10521592da1d44",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_OL_GAMEROOM_MSG",
+   "kind": "code",
+   "va": "0x004E4A30",
+   "len": 32,
+   "sha256": "8dd4f40833a10c2cdc79f2fa0a03669a0a730ce8afc419c0d5640a667c110ba4",
+   "start": true
+  },
+  {
+   "name": "NFSU2_VTABLE_LAN_BROWSER",
+   "kind": "data",
+   "va": "0x00796420",
+   "len": 16,
+   "sha256": "bee6fe57ad6b0f1165c5f23882ce32bb2d3764e2f2c94e74384529eb4a249536"
+  },
+  {
+   "name": "NFSU2_FN_OL_HUD_ROWS",
+   "kind": "code",
+   "va": "0x004F80E0",
+   "len": 32,
+   "sha256": "de9bf7b6e7b59deecd9cbd0d18ea67846ba1ada679034d55c7df21d1abb4f8a7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_STR_ONLINE_PLAYER_FMT",
+   "kind": "string",
+   "va": "0x00798C88",
+   "len": 16,
+   "sha256": "bcacbd77d74f4a300a3b84f6f4c98f35a05e81e6f7fae8e1e4fc076db23b47dd"
+  },
+  {
+   "name": "NFSU2_PERF_CLASS_THRESHOLDS",
+   "kind": "data",
+   "va": "0x007A1A84",
+   "len": 16,
+   "sha256": "018d4f6b9602bf5e7d689576d7bd0d7fadd4cc53ab6b133e72133c3a9cac6784"
+  },
+  {
+   "name": "NFSU2_FN_SPEC_RECOMPUTE",
+   "kind": "code",
+   "va": "0x005AC4F0",
+   "len": 32,
+   "sha256": "d41287398d822eb9ed1581f6e9af386ec9d6580d40f5150640a0529bb6f61b3a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_CATEGORY_ACCUM",
+   "kind": "code",
+   "va": "0x005A64A0",
+   "len": 32,
+   "sha256": "fd4f9b74ae4b747939b0a4379065b49a03f43ea3567c5972c5438de1fe19fe40",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_WEIGHT",
+   "kind": "code",
+   "va": "0x005A6B50",
+   "len": 32,
+   "sha256": "2f6f56e622f06c163730183482ca4d742b4bb1436fcf9bff617b41bc224d8610",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_TRANSMISSION",
+   "kind": "code",
+   "va": "0x005A6BD0",
+   "len": 32,
+   "sha256": "399954ba3f2552925cd11ffafe4878b3c12769d5989daac98f19710afbc3c4ef",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_ENGINE",
+   "kind": "code",
+   "va": "0x005A6D00",
+   "len": 32,
+   "sha256": "18d341a75350fe8beb11f77b3d183eb43212055c72fdde6d90a29b7c74ab1012",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_TURBO",
+   "kind": "code",
+   "va": "0x005A6E30",
+   "len": 32,
+   "sha256": "8c9269e5e160caedd8e390010a4fb6d676c8eb4dc30d829fb070a7d745a9457d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_SUSPENSION",
+   "kind": "code",
+   "va": "0x005A6FA0",
+   "len": 32,
+   "sha256": "cae8eddcd24fb6ddb670b3f2bd45de6783a8c0a85ba2dd126dc45a20f5953542",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_BRAKES",
+   "kind": "code",
+   "va": "0x005A7140",
+   "len": 32,
+   "sha256": "df117bf753198844722ed4ef381ef5a9c0deefe47be2c4f5c1635a87573bd006",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_ECU",
+   "kind": "code",
+   "va": "0x005A71C0",
+   "len": 32,
+   "sha256": "a0a1c48a40c8b9bbc3935d6f5c2713f674ca04c553e4d21d2e05e7508f294bbe",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_TYRES",
+   "kind": "code",
+   "va": "0x005A7360",
+   "len": 32,
+   "sha256": "51df843df3ad430e8db53df99962e1aca44fdfa5f7dbef5e543ffe38d26287e6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_APPLY_AERO",
+   "kind": "code",
+   "va": "0x005A74A0",
+   "len": 32,
+   "sha256": "c570d8683f46a1c6091af30a9200fb794b8356003865721e41150cc97eb3b3c7",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_APPLY_TURBO",
+   "kind": "code",
+   "va": "0x005AC55B",
+   "len": 32,
+   "sha256": "896bbccd704718f7c12fcfa6d04970c5fbd14d9dca8b71d9cf81ce5d91f8079d"
+  },
+  {
+   "name": "NFSU2_SITE_LEVELS_ZEROED",
+   "kind": "code",
+   "va": "0x005AC53D",
+   "len": 32,
+   "sha256": "9c968fcb9829649f3d38b7b63c5538c98e732b46193b9d8afb36c0754eae82e0"
+  },
+  {
+   "name": "NFSU2_SITE_INERTIA_DERIVED",
+   "kind": "code",
+   "va": "0x005AC662",
+   "len": 32,
+   "sha256": "0fc4d5e5f0d3cd4a582223dc127cc769558a497b39673a6b5b01c1457a8f0d7a"
+  },
+  {
+   "name": "NFSU2_SITE_SPEEDLIMIT_ZERO",
+   "kind": "code",
+   "va": "0x005A71F5",
+   "len": 32,
+   "sha256": "fc92bfbcba57a91cdf7dc3e159421f994536889a9072fea5a36f610685e51a2f"
+  },
+  {
+   "name": "NFSU2_FN_SPEC_APPLY_PARTS",
+   "kind": "code",
+   "va": "0x005997E0",
+   "len": 32,
+   "sha256": "e3baf7d5c046d8c2bbc15831c84d337519cbd56bfd64a1ffb7da9f87492b48b2",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SPEC_RECOMPUTE_B",
+   "kind": "code",
+   "va": "0x005B4780",
+   "len": 32,
+   "sha256": "c3837e3d2d0578b417ede5980df63f4121cae82d31dc1ab4e24f2f2b611ac04a",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SPEC_REFRESH_INNER",
+   "kind": "code",
+   "va": "0x005B4DC0",
+   "len": 32,
+   "sha256": "daa969e2015525a8037f418e3b36feabf01ec3d0c9b05dbe224c38f9ee9ea44f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SPEC_GET_LAZY",
+   "kind": "code",
+   "va": "0x005B5330",
+   "len": 25,
+   "sha256": "ee627594866d8ff17b977fe7400cdb80f0a75e6936974653056782e778261b84",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_FIELD",
+   "kind": "code",
+   "va": "0x0059B200",
+   "len": 32,
+   "sha256": "3784dae06ad9fe8d371f394607f10f05ce1653e55df3d6907a82cf546ea26adc",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_IDX_BOUND",
+   "kind": "code",
+   "va": "0x0059B206",
+   "len": 32,
+   "sha256": "affbcf4cc55d8a4ba0027fc0889b0a2451d7f6fc8bfd5d3c1f9c09e1b82f3859"
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_INVERTED",
+   "kind": "code",
+   "va": "0x005B2A3A",
+   "len": 32,
+   "sha256": "ca040ab515fa4186678576a5c3b20283475c3e200618ad24d3a397333b0e5a35"
+  },
+  {
+   "name": "NFSU2_FN_DYNO_IS_TUNABLE",
+   "kind": "code",
+   "va": "0x0059B080",
+   "len": 32,
+   "sha256": "0d04ff8188716b482868d393c718c746122a9ba41e412693748c7243dcae7c41",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_SET",
+   "kind": "code",
+   "va": "0x005B4670",
+   "len": 32,
+   "sha256": "c1f878d3816e2c8efcb7f6f5fc503514d3a9a3950bd9c5d2ea79246218860a07",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_GET",
+   "kind": "code",
+   "va": "0x005B3E40",
+   "len": 32,
+   "sha256": "bf61b64dbbf069b800cd1e8ad2797d8e84dd2377a5bebfce7d944433b377514d",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_RANGE",
+   "kind": "code",
+   "va": "0x005B2980",
+   "len": 32,
+   "sha256": "24e5ad8b6c6dd2e62e0afca4347679b0f2513ac96ea37659a6a10258b665f609",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_RANGE_FIND",
+   "kind": "code",
+   "va": "0x0059AE40",
+   "len": 32,
+   "sha256": "32e87f7beac7ba433c51c84b89dc616c7ef37762596345044c1dc17d5c92bf8f",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_RESET",
+   "kind": "code",
+   "va": "0x0059AFE0",
+   "len": 32,
+   "sha256": "9a5379543a9d4df8a29f8f422077fc96ce68e4f564ab14cc7a90fae31fc0f8e6",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_READ",
+   "kind": "code",
+   "va": "0x0059AEE0",
+   "len": 32,
+   "sha256": "673c89212fc54009e89de7fc86c20ee95ce37ec776cc8b42982db48dbc74aa63",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_WRITE",
+   "kind": "code",
+   "va": "0x0059AF80",
+   "len": 32,
+   "sha256": "0b6d8040f8c60a906ebd7e25ae2aac100345a1240ed09e69b9c5bd008f43764c",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_DYNO_APPLY",
+   "kind": "code",
+   "va": "0x005B3EE0",
+   "len": 32,
+   "sha256": "3cb899f1ced5018c16edeb38f5ba861bccf57e5f623532f697333a69e9863df0",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_SET_WRITE",
+   "kind": "code",
+   "va": "0x005B46A9",
+   "len": 32,
+   "sha256": "3adc88de486b7fb99a3041e9ed724faa2a0b7bd9d42de0df7b9ec7280de64905"
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_SET_GUARD",
+   "kind": "code",
+   "va": "0x005B46E4",
+   "len": 32,
+   "sha256": "1613ca9f37ea8e5469abf369f71e6ad6b5df2282d6fc315ab4e58274230d7c96"
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_GEARLOOP_INIT",
+   "kind": "code",
+   "va": "0x005B46DC",
+   "len": 32,
+   "sha256": "ac9851098cf39580aa72a005548d7a340c5bf35ecf1a1de48a6f2d945f807575"
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_GEARLOOP_TOP",
+   "kind": "code",
+   "va": "0x005B46E1",
+   "len": 32,
+   "sha256": "3aad4daa2d65d8b37c90c927b7e7d9f3c4b1ad3ff82b0f88518569731b8826c3"
+  },
+  {
+   "name": "NFSU2_SITE_DYNO_GEARLOOP_NEXT",
+   "kind": "code",
+   "va": "0x005B470C",
+   "len": 32,
+   "sha256": "f85703493c6e6c67e4f7845ca1d23925e6ca345a63f451f5ca6591eaace9b050"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_GAME1",
+   "kind": "code",
+   "va": "0x005DEF7E",
+   "len": 32,
+   "sha256": "e68ecaa92994124f02dc9575c4e4e085dd2b5aee988825177abad9888b20aab2"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_GAME2",
+   "kind": "code",
+   "va": "0x005F29AD",
+   "len": 32,
+   "sha256": "54071fe42b8f78b7343f3990d88ec7c04a5719c0be46703a84ffcb366ac39468"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_GAME3",
+   "kind": "code",
+   "va": "0x00631F2E",
+   "len": 32,
+   "sha256": "4dcef1707a0564693e262ca2e56ba7522bd31e57fe72df07fb58cf2155ea0ee9"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_GAME4",
+   "kind": "code",
+   "va": "0x00631F94",
+   "len": 32,
+   "sha256": "2e158340798d596d651ba91e1a4e228071391d4ab24de01babd8d8d19b2ba8da"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_LIB1",
+   "kind": "code",
+   "va": "0x0070226C",
+   "len": 28,
+   "sha256": "4541950bd4a0f77a5538ede78caa77e147e3ec2ffdb550076e1f885a736ce388"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_LIB2",
+   "kind": "code",
+   "va": "0x007022FD",
+   "len": 32,
+   "sha256": "64057c41f22c8bbd16dfcff4a9c0b773ad2438fb8445780f94b5142d599b1d9f"
+  },
+  {
+   "name": "NFSU2_SITE_X290_STORE_LIB3",
+   "kind": "code",
+   "va": "0x00703AE0",
+   "len": 32,
+   "sha256": "dacccceb983f996dbe8e5a1a76bb3e58897e28af66eb74eddee66a273db35f91"
+  },
+  {
+   "name": "NFSU2_FN_DYNO_PRESET_LABEL",
+   "kind": "code",
+   "va": "0x00549760",
+   "len": 32,
+   "sha256": "41c14309c46a66dbf9cf50558f139094e352cc1bb8dbca578e43e3c7a00a6b07",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_MAIN",
+   "kind": "code",
+   "va": "0x00580E00",
+   "len": 32,
+   "sha256": "b64ad64c37a182c04dc3fd3ae74be9ea231f0d7178dde6412592e8ce23e99253",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_LOAD_GLOBALB",
+   "kind": "code",
+   "va": "0x0057FB40",
+   "len": 32,
+   "sha256": "0d9edcfa50fff91e5930a325758ab4ab641015dd0a8349d743ed21b506a7229e",
+   "start": true
+  },
+  {
+   "name": "NFSU2_SITE_GLOBALB_LZC_IMM",
+   "kind": "code",
+   "va": "0x0057FB4B",
+   "len": 32,
+   "sha256": "b3fc3a3502f8aa37b5594d06918de7871b577b133eae18d441ed09d1206959f6"
+  },
+  {
+   "name": "NFSU2_STR_GLOBALB_LZC",
+   "kind": "string",
+   "va": "0x007A0D38",
+   "len": 18,
+   "sha256": "1b418183b1a8c3d40e3ab03721c716b35ae2b7743313d156458657b1f98b6b29"
+  },
+  {
+   "name": "NFSU2_SITE_GLOBALB_BUN_IMM",
+   "kind": "code",
+   "va": "0x0057FB67",
+   "len": 32,
+   "sha256": "5941cd9e15c080431647c7904ffd907d005aace4666689e2de62b8d331433c28"
+  },
+  {
+   "name": "NFSU2_STR_GLOBALB_BUN",
+   "kind": "string",
+   "va": "0x007A0D24",
+   "len": 18,
+   "sha256": "712a37935e321ca3749776a4b397ab77bfe5abda81be1a7b0525a7e39a5d6e44"
+  },
+  {
+   "name": "NFSU2_STR_SAVE_LEAF",
+   "kind": "string",
+   "va": "0x0078E8F4",
+   "len": 17,
+   "sha256": "870dec8bb07b054e6bf11b9b27bf208a5d4f131735647da3839182db8f2342c3"
+  },
+  {
+   "name": "NFSU2_FN_SAVE_DIR_NONEMPTY",
+   "kind": "code",
+   "va": "0x004A9C40",
+   "len": 32,
+   "sha256": "876486537fb4cfe0beb0e06696a2f699ae01b4882b4d727af4e0cebd4bf2f683",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_PSA_MOVIE_MSG",
+   "kind": "code",
+   "va": "0x004C53D0",
+   "len": 32,
+   "sha256": "1c447019546bd32c44ed20f2eded4e85c404b8f5e3c943ea6666b192df0d1551",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SAVE_SET_ROOT",
+   "kind": "code",
+   "va": "0x006FCCFE",
+   "len": 30,
+   "sha256": "87108b477f429789f4981726f42e3d2cb2c1dea212fd09d07fed2e018b0465b9",
+   "start": true
+  },
+  {
+   "name": "NFSU2_FN_SAVE_SET_ROOT_THUNK",
+   "kind": "code",
+   "va": "0x006FC01E",
+   "len": 11,
+   "sha256": "d5f62680ea5648d24c9f6a1d57283cc96de7392394cc7856455c43b575118ed5",
+   "start": true
+  },
+  {
+   "name": "NFSU2_BINSEC_CAREER_RACES",
+   "kind": "bun",
+   "id": "0x00034A11",
+   "stride": 136,
+   "count": 224,
+   "size": 30464,
+   "sha256": "fd1e5408897608c3072241f7ea4c4d59665444cc524b03e44065a414e128c49f"
+  },
+  {
+   "name": "NFSU2_BINSEC_CAREER_SHOPS",
+   "kind": "bun",
+   "id": "0x00034A12",
+   "stride": 160,
+   "count": 24,
+   "size": 3840,
+   "sha256": "523bc8cfcaab432c01257dd7623dc6bf2370c7b5e8db3584323d4437b14a19dd"
+  },
+  {
+   "name": "NFSU2_BINSEC_PART_BRANDS",
+   "kind": "bun",
+   "id": "0x00034A14",
+   "stride": 68,
+   "count": 35,
+   "size": 2380,
+   "sha256": "a0fdf467bea22df70be06221a32fb40d66ad688fbf65fb6c73703f7d74d6d98a"
+  },
+  {
+   "name": "NFSU2_BINSEC_PART_DATA",
+   "kind": "bun",
+   "id": "0x00034A15",
+   "stride": 380,
+   "count": 30,
+   "size": 11400,
+   "sha256": "6ad3ca9c3f5f199b22f230a13908d019913c64f8901e695d43ae30b1e57196ab"
+  },
+  {
+   "name": "NFSU2_BINSEC_SHOWCASE_RECORDS",
+   "kind": "bun",
+   "id": "0x00034A16",
+   "stride": 64,
+   "count": 30,
+   "size": 1920,
+   "sha256": "fb91a836d9818e5c4da18ac0f47c3b7bc81363c9a3a345cc32f23bc0ab97db43"
+  },
+  {
+   "name": "NFSU2_BINSEC_STAGE_SETTINGS",
+   "kind": "bun",
+   "id": "0x00034A18",
+   "stride": 80,
+   "count": 6,
+   "size": 480,
+   "sha256": "daed379ce3a46f0646a8716d3ef2cf001e2da582cd4012331cfb1952337776c3"
+  },
+  {
+   "name": "NFSU2_BINSEC_SPONSORS",
+   "kind": "bun",
+   "id": "0x00034A19",
+   "stride": 16,
+   "count": 20,
+   "size": 320,
+   "sha256": "423d9ac7f1862c845fc1ffb1d9b5b8adab05681ccab2820b46e93ee4d516b918"
+  },
+  {
+   "name": "NFSU2_BINSEC_SHOWCASE_OFFERS",
+   "kind": "bun",
+   "id": "0x00034A1B",
+   "stride": 24,
+   "count": 28,
+   "size": 672,
+   "sha256": "b4cfc2e81f7faba703929ad0ea3f4c0206a1c5ce6cd40cea724f7aa4ac9fab0d"
+  },
+  {
+   "name": "NFSU2_BINSEC_UPGRADE_UNLOCK",
+   "kind": "bun",
+   "id": "0x00034A1C",
+   "stride": 40,
+   "count": 86,
+   "size": 3440,
+   "sha256": "c4a2880ab5d648cabdf8b2cf25cf3558c8170763b9ce436a1e38b98a43d8d90e"
+  },
+  {
+   "name": "NFSU2_BINSEC_STRING_POOL",
+   "kind": "bun",
+   "id": "0x00034A1D",
+   "stride": 1,
+   "count": 10492,
+   "size": 10492,
+   "sha256": "470655c90706b5730478b0fd05d61b76896d0468499e93a9c2653afe1fb1a484"
+  },
+  {
+   "name": "NFSU2_BINSEC_CAR_UNLOCKS",
+   "kind": "bun",
+   "id": "0x00034A1F",
+   "stride": 12,
+   "count": 24,
+   "size": 288,
+   "sha256": "20c490863eb2e63e95a3875c9a78c6fc0bf5471b54b2e938c799b788e38d8b38"
+  }
+ ]
+}
