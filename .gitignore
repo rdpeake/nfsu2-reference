@@ -1,0 +1,5 @@
+*.o
+selftest
+a.out
+__pycache__/
+*.pyc
