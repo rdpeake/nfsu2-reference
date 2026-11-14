@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<title>SPEED2.EXE address space</title>
+<rect width="960" height="400" rx="8" fill="#ffffff"/>
+<text x="50" y="26" font-size="15" font-weight="bold" fill="#222">SPEED2.EXE image, 0x00400000..0x00932000 (to scale)</text>
+<rect x="50.0" y="44" width="1.0" height="40" fill="#bbbbbb" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="50.6" y="44" width="580.5" height="40" fill="#4c78a8" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="631.3" y="44" width="64.7" height="40" fill="#9ecae9" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="696.6" y="44" width="34.3" height="40" fill="#54a24b" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="730.9" y="44" width="102.4" height="40" fill="#a6d98f" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="833.7" y="44" width="36.4" height="40" fill="#b279a2" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="870.6" y="44" width="38.0" height="40" fill="#e45756" stroke="#ffffff" stroke-width="0.5"/>
+<rect x="908.7" y="44" width="1.3" height="40" fill="#9d755d" stroke="#ffffff" stroke-width="0.5"/>
+<text x="58.6" y="69" fill="#fff" font-weight="bold">.text 0x00401000..0x00782AF1 (3.68 MB)</text>
+<line x1="663.7" y1="84" x2="663.7" y2="96" stroke="#666" stroke-width="0.8"/>
+<text x="659.7" y="100" fill="#222" text-anchor="end">.rdata 0x00783000</text>
+<line x1="713.8" y1="84" x2="713.8" y2="111" stroke="#666" stroke-width="0.8"/>
+<text x="709.8" y="115" fill="#222" text-anchor="end">.data, initialised 0x007E8000</text>
+<line x1="782.1" y1="84" x2="782.1" y2="126" stroke="#666" stroke-width="0.8"/>
+<text x="778.1" y="130" fill="#222" text-anchor="end">.data, zero-filled (BSS) 0x0081D000..0x008BB5F8</text>
+<line x1="851.9" y1="84" x2="851.9" y2="141" stroke="#666" stroke-width="0.8"/>
+<text x="847.9" y="145" fill="#222" text-anchor="end">.rsrc 0x008BC000</text>
+<line x1="889.6" y1="84" x2="889.6" y2="156" stroke="#666" stroke-width="0.8"/>
+<text x="885.6" y="160" fill="#222" text-anchor="end">unnamed RW section 0x008F5000..0x0092FC16</text>
+<line x1="909.4" y1="84" x2="909.4" y2="171" stroke="#666" stroke-width="0.8"/>
+<text x="905.4" y="175" fill="#222" text-anchor="end">rebuilt imports 0x00930000</text>
+<text x="50" y="190" font-size="15" font-weight="bold" fill="#222">.text expanded: game code and the 17 library ranges (NFSU2_TEXT_LIB_*)</text>
+<rect x="50" y="200" width="860" height="40" fill="#4c78a8"/>
+<rect x="596.9" y="200" width="147.1" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="744.0" y="200" width="1.6" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="745.6" y="200" width="10.7" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="774.2" y="200" width="0.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="774.5" y="200" width="8.7" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="784.6" y="200" width="21.2" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="815.4" y="200" width="20.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="836.2" y="200" width="3.1" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="839.3" y="200" width="4.3" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="843.6" y="200" width="27.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="871.4" y="200" width="0.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="872.0" y="200" width="0.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="872.7" y="200" width="0.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="872.7" y="200" width="18.3" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="891.0" y="200" width="1.9" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="892.9" y="200" width="0.8" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<rect x="893.1" y="200" width="9.0" height="40" fill="#f58518" stroke="#ffffff" stroke-width="0.4"/>
+<text x="58.0" y="225" fill="#fff" font-weight="bold">game code 0x00401000..0x0063BD30</text>
+<text x="602.9" y="225" fill="#222" font-weight="bold">D3DX9</text>
+<line x1="764.4" y1="240" x2="764.4" y2="252" stroke="#666" stroke-width="0.8"/>
+<text x="760.4" y="256" fill="#222" text-anchor="end">EAGL, RealGraph, RealCore 0x006D7100..0x006FE500</text>
+<line x1="795.2" y1="240" x2="795.2" y2="267" stroke="#666" stroke-width="0.8"/>
+<text x="791.2" y="271" fill="#222" text-anchor="end">On2 VP6 video 0x006FFCB6</text>
+<line x1="829.5" y1="240" x2="829.5" y2="282" stroke="#666" stroke-width="0.8"/>
+<text x="825.5" y="286" fill="#222" text-anchor="end">EA audio, speech, music 0x0071FE8A..0x0073D5A0</text>
+<line x1="857.9" y1="240" x2="857.9" y2="297" stroke="#666" stroke-width="0.8"/>
+<text x="853.9" y="301" fill="#222" text-anchor="end">GmUtil online SDK, MD5, SHA-1 0x0073D5A0..0x0075B420</text>
+<line x1="882.8" y1="240" x2="882.8" y2="312" stroke="#666" stroke-width="0.8"/>
+<text x="878.8" y="316" fill="#222" text-anchor="end">MSVC CRT + zlib 0x0075BC7E..0x00770D16</text>
+<line x1="897.6" y1="240" x2="897.6" y2="327" stroke="#666" stroke-width="0.8"/>
+<text x="893.6" y="331" fill="#222" text-anchor="end">EH funclets 0x00771158..0x0077A700</text>
+<line x1="906.0" y1="240" x2="906.0" y2="342" stroke="#666" stroke-width="0.8"/>
+<text x="902.0" y="346" fill="#222" text-anchor="end">game again: static initialisers 0x0077A700</text>
+<rect x="50" y="378" width="12" height="12" fill="#4c78a8"/>
+<text x="66" y="388" fill="#222">game code</text>
+<rect x="147" y="378" width="12" height="12" fill="#f58518"/>
+<text x="163" y="388" fill="#222">statically linked library (32.0% of .text)</text>
+<rect x="462" y="378" width="12" height="12" fill="#a6d98f"/>
+<text x="478" y="388" fill="#222">zero-filled at load</text>
+<rect x="626" y="378" width="12" height="12" fill="#e45756"/>
+<text x="642" y="388" fill="#222">mapped, unreferenced</text>
+</svg>
